@@ -13,3 +13,11 @@ This variable will configure which-key to sort the bindings so the bibtex-action
 ``` elisp
 (setq which-key-sort-order 'which-key-description-order)
 ```
+
+# tablist-mode
+
+For marking candidates in the `embark-collect` buffer. Still need code to bind this to embark.
+
+# ` embark-collect-direct-action-minor-mode`
+
+This allows you to bypass the `embark-act` command and invoke actions directly.
