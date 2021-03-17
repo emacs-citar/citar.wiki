@@ -20,4 +20,4 @@ For marking candidates in the `embark-collect` buffer. Still need code to bind t
 
 ## ` embark-collect-direct-action-minor-mode`
 
-This allows you to bypass the `embark-act` command and invoke actions directly.
+This allows you to bypass the `embark-act` command and invoke actions directly within a collect buffer.
