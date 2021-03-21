@@ -1,6 +1,7 @@
 ## UI
 
-The `bibtex-completion-display-formats` variable is your friend (see [docs](https://github.com/tmalsburg/helm-bibtex#customize-layout-of-search-results)), but here's an example:
+The `bibtex-completion-display-formats` variable is your friend. 
+See [the docs](https://github.com/tmalsburg/helm-bibtex#customize-layout-of-search-results), but here's an example:
 
 ``` elisp
 (setq! bibtex-completion-display-formats
