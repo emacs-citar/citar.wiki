@@ -1,3 +1,22 @@
+## UI
+
+The `bibtex-completion-display-formats` variable is your friend (see [docs](https://github.com/tmalsburg/helm-bibtex#customize-layout-of-search-results)), but here's an example:
+
+``` elisp
+(setq! bibtex-completion-display-formats
+  '((t . "${=has-pdf=:1} ${=has-note=:1}	${author:24} ${title:64} ${year:4}")))
+```
+
+### Using icons instead of plain-text symbols
+
+#### All-the-icons
+
+TODO
+
+#### Nerd-fonts
+
+TODO
+
 ## Embark
 
 Bind the keymap to `embark-act` like so:
@@ -6,7 +25,7 @@ Bind the keymap to `embark-act` like so:
 (add-to-list 'embark-keymap-alist '(bibtex . bibtex-actions-map))
 ```
 
-## Which-key
+### Which-key
 
 This variable will configure which-key to sort the bindings so the bibtex-action ones are grouped first.
 
@@ -14,10 +33,11 @@ This variable will configure which-key to sort the bindings so the bibtex-action
 (setq which-key-sort-order 'which-key-description-order)
 ```
 
-## tablist-mode
+### tablist-mode
 
-For marking candidates in the `embark-collect` buffer. Still need code to bind this to embark.
+For marking candidates in the `embark-collect` buffer. 
+TODO Still need code to bind this to embark.
 
-## ` embark-collect-direct-action-minor-mode`
+### ` embark-collect-direct-action-minor-mode`
 
 This allows you to bypass the `embark-act` command and invoke actions directly within a collect buffer.
