@@ -25,8 +25,17 @@ Bind the keymap to `embark-act` like so:
 ``` elisp
 (add-to-list 'embark-keymap-alist '(bibtex . bibtex-actions-map))
 ```
+### Easy access to the keybindings from `embark-act`
 
-### Which-key
+You have, again, options.
+
+#### Default embark prompter
+
+You can setup the default prompter per the [embark README](https://github.com/oantolin/embark#showing-a-reminder-of-available-actions).
+
+[This commit](https://github.com/oantolin/embark/commit/2324b6d45b7fed2f9d9a7f22d60250fca5a7903f) also adds an option to use prefix completion.
+
+#### Which-key
 
 This variable will configure which-key to sort the bindings so the bibtex-action ones are grouped first.
 
