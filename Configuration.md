@@ -1,7 +1,7 @@
 ## UI
 
 ``` elisp
-(setq! bibtex-actions-display-template
+(setq bibtex-actions-display-template
   '((t . "${=has-pdf=:1} ${=has-note=:1}	${author:24} ${title:64} ${year:4}")))
 ```
 
