@@ -1,10 +1,7 @@
 ## UI
 
-The `bibtex-completion-display-formats` variable is your friend. 
-See [the docs](https://github.com/tmalsburg/helm-bibtex#customize-layout-of-search-results), but here's an example:
-
 ``` elisp
-(setq! bibtex-completion-display-formats
+(setq! bibtex-actions-display-template
   '((t . "${=has-pdf=:1} ${=has-note=:1}	${author:24} ${title:64} ${year:4}")))
 ```
 
