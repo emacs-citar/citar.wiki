@@ -1,3 +1,25 @@
+## Expand proactive loading of library to PDFs and notes
+
+Bibtex-completion will currently automatically reload your library if the bib files change.
+
+If you want to expand this to doing the same for PDFs in your PDF directory, you can add [something like this](https://github.com/tmalsburg/helm-bibtex/issues/369#issuecomment-816710030) (also, see that issue for why this is difficult to include in bibtex-completion) to your config (untested ATM):
+
+``` elisp
+(file-notify-add-watch bibtex-completion-library-path
+                       '(change)
+                       (lambda (event) (bibtex-competion-candidates)))
+```
+
+... and for notes, say in the context of an org-roam-bibtex setup:
+
+``` elisp
+(file-notify-add-watch bibtex-completion-note-path
+                       '(change)
+                       (lambda (event) (bibtex-competion-candidates)))
+```
+
+For more
+
 ## UI
 
 ``` elisp
