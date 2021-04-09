@@ -7,7 +7,7 @@ If you want to expand this to doing the same for PDFs in your PDF directory, you
 ``` elisp
 (file-notify-add-watch bibtex-completion-library-path
                        '(change)
-                       (lambda (event) (bibtex-competion-candidates)))
+                       (lambda (event) (bibtex-completion-candidates)))
 ```
 
 ... and for notes, say in the context of an org-roam-bibtex setup:
@@ -15,10 +15,10 @@ If you want to expand this to doing the same for PDFs in your PDF directory, you
 ``` elisp
 (file-notify-add-watch bibtex-completion-note-path
                        '(change)
-                       (lambda (event) (bibtex-competion-candidates)))
+                       (lambda (event) (bibtex-completion-candidates)))
 ```
 
-For more
+Note: I'm a little unclear if the callback there should be to that function, or to `bibtex-actions--get-candidates`; or both.
 
 ## UI
 
