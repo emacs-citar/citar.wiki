@@ -1,32 +1,7 @@
 ## Proactive reloading of library
 
-Bibtex-completion automatically reloads your library if the bib files change.
-
-Bibtex-actions does not, in part because of the complexity, and in part to give users more flexibility ([see this discussion for more](https://github.com/tmalsburg/helm-bibtex/issues/369)).
-
-If you want this functionality, you can simply add this to your config (untested ATM, and contingent on merging PR 71):
-
-``` elisp
-(file-notify-add-watch bibtex-completion-bibliography
-                       '(change)
-                       (lambda (event) (bibtex-actionss--reload-candidates-cache)))
-```
-
-If you want to expand this to doing the same for PDFs in your PDF directory, you can add something like this:
-
-``` elisp
-(file-notify-add-watch bibtex-completion-library-path
-                       '(change)
-                       (lambda (event) (bibtex-actionss--reload-candidates-cache)))
-```
-
-... and for notes, say in the context of an org-roam-bibtex setup:
-
-``` elisp
-(file-notify-add-watch bibtex-completion-note-path
-                       '(change)
-                       (lambda (event) (bibtex-actionss--reload-candidates-cache)))
-```
+The README includes a section on this. 
+If you have other setups you use, put them here.
 
 ## UI
 
