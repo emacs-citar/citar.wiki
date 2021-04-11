@@ -2,12 +2,12 @@
 
 Bibtex-completion will currently automatically reload your library if the bib files change.
 
-If you want to expand this to doing the same for PDFs in your PDF directory, you can add [something like this](https://github.com/tmalsburg/helm-bibtex/issues/369#issuecomment-816710030) (also, see that issue for why this is difficult to include in bibtex-completion) to your config (untested ATM):
+If you want to expand this to doing the same for PDFs in your PDF directory, you can add [something like this](https://github.com/tmalsburg/helm-bibtex/issues/369#issuecomment-816710030) (also, see that issue for why this is difficult to include in bibtex-completion) to your config (untested ATM, and contingent on merging PR 71):
 
 ``` elisp
 (file-notify-add-watch bibtex-completion-library-path
                        '(change)
-                       (lambda (event) (bibtex-completion-candidates)))
+                       (lambda (event) (bibtex-actionss--reload-candidates-cache)))
 ```
 
 ... and for notes, say in the context of an org-roam-bibtex setup:
@@ -15,7 +15,7 @@ If you want to expand this to doing the same for PDFs in your PDF directory, you
 ``` elisp
 (file-notify-add-watch bibtex-completion-note-path
                        '(change)
-                       (lambda (event) (bibtex-completion-candidates)))
+                       (lambda (event) (bibtex-actionss--reload-candidates-cache)))
 ```
 
 Note: I'm a little unclear if the callback there should be to that function, or to `bibtex-actions--get-candidates`; or both.
