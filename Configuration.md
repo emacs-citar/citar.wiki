@@ -18,8 +18,6 @@ If you want to expand this to doing the same for PDFs in your PDF directory, you
                        (lambda (event) (bibtex-actionss--reload-candidates-cache)))
 ```
 
-Note: I'm a little unclear if the callback there should be to that function, or to `bibtex-actions--get-candidates`; or both.
-
 ## UI
 
 ``` elisp
