@@ -4,7 +4,7 @@ Bibtex-completion automatically reloads your library if the bib files change.
 
 Bibtex-actions does not, in part because of the complexity, and in part to give users more flexibility ([see this discussion for more](https://github.com/tmalsburg/helm-bibtex/issues/369)).
 
-If you want to add this, you can simply add this to your config (untested ATM, and contingent on merging PR 71):
+If you want this functionality, you can simply add this to your config (untested ATM, and contingent on merging PR 71):
 
 ``` elisp
 (file-notify-add-watch bibtex-completion-bibliography
