@@ -10,7 +10,7 @@ Possible script. Feel to improve this:
 ``` elisp
 (defun my/add-bib-watches (paths)
   "Add path watches for all PATHS."
-  ;; TODO add message for success/failure
+  ;; TODO add message for success/failure; what about removal?
   (let ((flat-paths (-flatten paths)))
     (cl-loop
      for path in flat-paths
