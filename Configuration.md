@@ -3,6 +3,32 @@
 The README includes a section on this. 
 If you have other setups you use, put them here.
 
+### Automating path watches
+
+Possible script. Feel to improve this:
+
+``` elisp
+(defun my/add-bib-watches (paths)
+  "Add path watches for all PATHS."
+  ;; TODO add message for success/failure
+  (let ((flat-paths (-flatten paths)))
+    (cl-loop
+     for path in flat-paths
+     do
+     (file-notify-add-watch
+      path '(change) 'bibtex-actions-refresh))))
+
+(defvar my/bib-paths
+ (list
+  bibtex-completion-bibliography
+  bibtex-completion-notes-path
+  bibtex-completion-library-path
+  "My bib paths."))
+
+;; Add watches for all bib paths.
+(my/add-bib-watches my/bib-paths)
+```
+
 ## UI
 
 ``` elisp
