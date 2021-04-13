@@ -28,6 +28,7 @@ Possible script. Feel to improve this:
 ;; Add watches for all bib paths.
 (my/add-bib-watches my/bib-paths)
 ```
+Note: `bibtex-comoletion` sets up path watches for the bib file(s) automatically, and this currently cannot be turned off. This means if you use `ivy-bibtex` or `helm-bibtex` along with `bibtex-actions` for some reason, it's possible for you to end up with more than one call of `bibtex-comoletion-candidates` on a path change.
 
 ## UI
 
