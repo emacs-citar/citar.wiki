@@ -1,3 +1,13 @@
+## A single "entry" command?
+
+A flat list of standard Emacs commands plus Embark gives a lot of flexibility.
+
+If you come from `helm-bibtex` or `ivy-bibtex` and crave a shorter entry point, however, the simple solution is simply to define an alias to what you'd like to be your default command; like:
+
+``` elisp
+(defalias 'my/bibtex 'bibtex-actions-insert-citation)
+```
+
 ## Proactive reloading of library
 
 The README includes a section on this. 
