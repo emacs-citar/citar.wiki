@@ -15,7 +15,7 @@ If you have other setups you use, put them here.
 
 ### Automating path watches
 
-Possible script. Feel to improve this:
+Possible script. Feel to improve this (there may be some ideas in [this file](https://github.com/raxod502/straight.el/pull/694/files#diff-caa16b4cb26e6340d33e2ece7841ac167be2fd3797a060ba41f2c16e62b181fc)?):
 
 ``` elisp
 (defun my/add-bib-watches (paths)
