@@ -10,6 +10,8 @@ If you come from `helm-bibtex` or `ivy-bibtex` and crave a shorter entry point, 
 
 ## Proactive reloading of library
 
+This is a feature included out of box in `ivy-bibtex` and `helm-bibtex`, but I have elected to leave it out for now at least, hoping we can find a better solution.
+
 The README includes a section on this. 
 If you have other setups you use, put them here.
 
