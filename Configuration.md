@@ -13,7 +13,7 @@ If you come from `helm-bibtex` or `ivy-bibtex` and crave a shorter entry point, 
 The README includes a section on this. 
 If you have other setups you use, put them here.
 
-Note: it seems to me a solution based on [watchexec](https://github.com/watchexec/watchexec) might be better/easier. I just noticed `straight.el` uses this.
+Note: it seems to me a solution based on [watchexec](https://github.com/watchexec/watchexec) might be better/easier. I just noticed `straight.el` uses this in its [watcher script](https://github.com/raxod502/straight.el/tree/master/watcher).
 
 ### Automating path watches
 
