@@ -22,7 +22,6 @@ While this is less-flexible than biblatex, for example, it's simpler for the use
 Nicolas suggested this, which would be a good way to handle some of the natbib and biblatex variants. 
 Possible examples: 
 
-- alt
-- full
-- caps
-- bare (the reverse of parentheses; so `locators/bare` would map to biblatex `\notecite`, for example, while `locators` without the sub-style would map to `\pnotecite`; it seems to me better to have removing enclosing punctuation be the sub-style, rather than adding it, but then does that mean for default style we'd do `[cite//bare:@doe]`?)
+- alt (removes citation enclosing punctuation)
+- full (?)
+- caps (?)
