@@ -2,17 +2,15 @@ This provides a mapping from possible `org-cite` style names to different export
 
 For `citeproc-org`, the asterisk represents a suggested supported style.
 
-|  org-cite substyle | org-cite shortcut | natbib     | biblatex  | citeproc-org |
-|-------------------:|:-----------------:|------------|-----------|--------------|
-| default (no style) |                   | citep      | autocite  |    default   |
-|               text |         t         | citet      |           |       *      |
-|             author |         a         | citeauthor |           |       *      |
-|              title |         ti        |            |           |       *      |
-|               year |         y         | citeyear   |           |       *      |
-|           locators |         l         |            |           |       *      |
-|             nocite |         n         |            |           |       *      |
-|                    |                   |            |           |              |
-|                    |                   |            |           |              |
+|  org-cite substyle | org-cite shortcut | natbib      | biblatex    | citeproc-org |
+|-------------------:|:-----------------:|-------------|-------------|--------------|
+| default (no style) |                   | \citep      |  \autocite  |    default   |
+|               text |         t         | \citet      | \textcite   |       *      |
+|             author |         a         | \citeauthor | \citeauthor |       *      |
+|              title |         ti        |             | \citetitle  |       *      |
+|               year |         y         | \citeyear   | \citeyear   |       *      |
+|           locators |         l         |             |             |       *      |
+|             nocite |         n         |             | \nocite     |       *      |
 
 Note that CSL implementations like `citeproc-el` are based around biblatex autocite-like functionality as default. 
 The CSL style controls how the default cite command is formatted. 
