@@ -24,4 +24,4 @@ Possible examples:
 
 - alt (removes citation enclosing punctuation)
 - full (rather than shortened, author list)
-- caps (?)
+- caps (force initial capitalization?)
