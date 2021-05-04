@@ -2,7 +2,7 @@ This provides a mapping from possible `org-cite` style names to different export
 
 For `citeproc-org`, the asterisk represents a suggested supported style.
 
-|  org-cite substyle | org-cite shortcut | natbib      | biblatex    | citeproc-org |
+|  org-cite style    | org-cite shortcut | natbib      | biblatex    | citeproc-org |
 |-------------------:|:-----------------:|-------------|-------------|--------------|
 | default (no style) |                   | \citep      | \autocite   |    default   |
 |               text |         t         | \citet      | \textcite   |       *      |
