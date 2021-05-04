@@ -19,8 +19,8 @@ While this is less-flexible than biblatex, for example, it's simpler for the use
 
 ## Sub-styles
 
-Nicolas suggested this, which would be a good way to handle some of the natbib and biblatex variants. 
-Possible examples: 
+Can be appended to the above styles as a way to handle some of the natbib and biblatex variants, without an explosion of styles. 
+Possible examples:
 
 - alt (removes citation enclosing punctuation)
 - full (rather than shortened, author list; for example, `\citet*`)
