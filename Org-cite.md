@@ -1,4 +1,4 @@
-This provides a mapping between possible `org-cite` style names to different export formats.
+This provides a mapping from possible `org-cite` style names to different export formats.
 
 For `citeproc-org`, the asterisk represents a suggested supported style.
 
