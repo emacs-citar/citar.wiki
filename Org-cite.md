@@ -4,7 +4,7 @@ For `citeproc-org`, the asterisk represents a suggested supported style.
 
 |  org-cite substyle | org-cite shortcut | natbib     | biblatex  | citeproc-org |
 |-------------------:|:-----------------:|------------|-----------|--------------|
-| default (no style) |                   | citep      | autocite? |    default   |
+| default (no style) |                   | citep      | autocite  |    default   |
 |               text |         t         | citet      |           |       *      |
 |             author |         a         | citeauthor |           |       *      |
 |              title |         ti        |            |           |       *      |
