@@ -20,4 +20,9 @@ While this is less-flexible than biblatex, for example, it's simpler for the use
 ## Sub-styles
 
 Nicolas suggested this, which would be a good way to handle some of the natbib and biblatex variants. 
-For example, for the `locators` style, there is a biblatex `notecite` variant without parentheses, that could fit here. 
+Possible examples: 
+
+- alt
+- full
+- caps
+- bare (the reverse of parentheses; so `locators/bare` would map to biblatex `\notecite`, for example, while `locators` without the sub-style would map to `\pnotecite`)
