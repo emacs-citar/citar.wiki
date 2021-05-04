@@ -13,7 +13,7 @@ For `citeproc-org`, the asterisk represents a suggested supported style.
 |             nocite |         n         |            |          |       *      |
 |                    |                   |            |          |              |
 |                    |                   |            |          |              |
-|                    |                   |            |          |              |
-|                    |                   |            |          |              |
-|                    |                   |            |          |              |
-|                    |                   |            |          |              |
+
+## Sub-styles
+
+Nicolas suggested this, which would be a good way to handle some of the natbib and biblatex variants.
