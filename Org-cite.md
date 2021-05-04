@@ -4,7 +4,7 @@ For `citeproc-org`, the asterisk represents a suggested supported style.
 
 |  org-cite substyle | org-cite shortcut | natbib      | biblatex    | citeproc-org |
 |-------------------:|:-----------------:|-------------|-------------|--------------|
-| default (no style) |                   | \citep      |  \autocite  |    default   |
+| default (no style) |                   | \citep      | \autocite   |    default   |
 |               text |         t         | \citet      | \textcite   |       *      |
 |             author |         a         | \citeauthor | \citeauthor |       *      |
 |              title |         ti        |             | \citetitle  |       *      |
@@ -19,4 +19,5 @@ While this is less-flexible than biblatex, for example, it's simpler for the use
 
 ## Sub-styles
 
-Nicolas suggested this, which would be a good way to handle some of the natbib and biblatex variants.
+Nicolas suggested this, which would be a good way to handle some of the natbib and biblatex variants. 
+For example, for the `locators` style, there is a biblatex `notecite` variant without parentheses, that could fit here. 
