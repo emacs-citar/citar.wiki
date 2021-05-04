@@ -25,4 +25,4 @@ Possible examples:
 - alt
 - full
 - caps
-- bare (the reverse of parentheses; so `locators/bare` would map to biblatex `\notecite`, for example, while `locators` without the sub-style would map to `\pnotecite`)
+- bare (the reverse of parentheses; so `locators/bare` would map to biblatex `\notecite`, for example, while `locators` without the sub-style would map to `\pnotecite`; am a little unsure on this one)
