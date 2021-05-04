@@ -9,8 +9,9 @@ For `citeproc-org`, the asterisk represents a suggested supported style.
 |             author |         a         | \citeauthor | \citeauthor |       *      |
 |              title |         ti        |             | \citetitle  |       *      |
 |               year |         y         | \citeyear   | \citeyear   |       *      |
-|           locators |         l         |             |             |       *      |
+|           locators |         l         |             | \pnotecite  |       *      |
 |             nocite |         n         |             | \nocite     |       *      |
+
 
 Note that CSL implementations like `citeproc-el` are based around biblatex autocite-like functionality as default. 
 The CSL style controls how the default cite command is formatted. 
