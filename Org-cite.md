@@ -23,5 +23,5 @@ Nicolas suggested this, which would be a good way to handle some of the natbib a
 Possible examples: 
 
 - alt (removes citation enclosing punctuation)
-- full (?)
+- full (rather than shortened, author list)
 - caps (?)
