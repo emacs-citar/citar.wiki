@@ -14,6 +14,9 @@ For `citeproc-org`, the asterisk represents a suggested supported style.
 |                    |                   |            |           |              |
 |                    |                   |            |           |              |
 
+Note that CSL implementations like `citeproc-el` are based around biblatex autocite-like functionality as default. 
+The CSL style controls how the default cite command is formatted. 
+While this is less-flexible than biblatex, for example, it's simpler for the user, as you use the same base command regardless of whether you are using an author-date, numeric, or note-based style.
 
 ## Sub-styles
 
