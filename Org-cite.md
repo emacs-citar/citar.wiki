@@ -26,6 +26,8 @@ Can be appended to the above styles as a way to handle some of the natbib and bi
 - full (rather than shortened, author list; for example `\citet*`)
 - caps (force initial capitalization?)
 
+TBD: if this is supported, and if yes, what the model and syntax (flat strings vs a delimited list).
+
 ## Caveats
 
 Not all styles and sub-styles are relevant to all intermediate output formats or final output styles.
