@@ -24,4 +24,4 @@ Can be appended to the above styles as a way to handle some of the natbib and bi
 - full (rather than shortened, author list; for example `\citet*`)
 - caps (force initial capitalization?)
 
-Note that `text/alt` would not make sense, as the sub-style in this case overrides the style.
+Note that `text/alt` would not make sense, as the sub-style in this case overrides the style, at least in author-date citation styles.
