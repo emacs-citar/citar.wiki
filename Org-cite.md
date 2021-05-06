@@ -1,4 +1,6 @@
-This provides a mapping from possible `org-cite` style names to different export formats.
+This provides a mapping from possible `org-cite` style and sub-style names to different export formats.
+
+## Style Names and Mappings
 
 For `citeproc-org`, the asterisk represents a suggested supported style.
 
@@ -26,7 +28,7 @@ Can be appended to the above styles as a way to handle some of the natbib and bi
 
 ## Caveats
 
-Not all styles and sub-styles are relevant to all final output styles.
+Not all styles and sub-styles are relevant to all intermediate output formats or final output styles.
 
 - in `text/alt` the sub-style overrides the style, at least in author-date citation styles
 - in `year/caps` the sub-style has no effect
