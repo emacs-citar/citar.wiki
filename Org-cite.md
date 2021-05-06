@@ -23,3 +23,5 @@ Can be appended to the above styles as a way to handle some of the natbib and bi
 - alt (removes citation enclosing punctuation; for example `cite:locators/alt` -> biblatex `\notecite`)
 - full (rather than shortened, author list; for example `\citet*`)
 - caps (force initial capitalization?)
+
+Note that `text/alt` would not make sense, as the sub-styles in this case would override the style.
