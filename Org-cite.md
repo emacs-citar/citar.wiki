@@ -4,7 +4,7 @@ This provides a mapping from possible `org-cite` style and sub-style names to di
 
 For `citeproc-org`, the asterisk represents a suggested supported style.
 
-|  org-cite substyle | org-cite shortcut | natbib      | biblatex    | citeproc-org | notes                            |
+|  org-cite style    | org-cite shortcut | natbib      | biblatex    | citeproc-org | notes                            |
 |-------------------:|:-----------------:|-------------|-------------|--------------|----------------------------------|
 | default (no style) |                   | \citep      |  \autocite  |    default   |                                  |
 |               text |         t         | \citet      | \textcite   |       *      |                                  |
