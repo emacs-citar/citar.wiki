@@ -31,6 +31,17 @@ TBD: if this is supported, and if yes, what the model and syntax; two options:
 1. a list (in the branch code, currently slash-delimited; so `cite/text/caps`)
 2. a string (`cite/caps+full` or shortcut of `cite/c+f`, where the sub-style is the string "c+f")
 
+My (Bruce) suggestion; allow 2, with the following:
+
+- `bare` (`b`)
+- `caps` (`c`)
+- `full` (`f`)
+- `bare+caps` (`b+c`)
+- `bare+caps+full` (`b+c+f`)
+- `caps+full` (`c+f`)
+
+Why? The problem is ditching sub-styles entirely is I don't see how to consistently and elegantly handle the `caps` case for default as well as styles.
+
 ## Caveats
 
 Not all styles and sub-styles are relevant to all intermediate output formats or final output styles.
