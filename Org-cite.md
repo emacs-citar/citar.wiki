@@ -40,7 +40,7 @@ My (Bruce) suggestion; allow 2, with the following:
 - `bare+caps+full` (`b+c+f`)
 - `caps+full` (`c+f`)
 
-Why? The problem is ditching sub-styles entirely is I don't see how to consistently and elegantly handle the `caps` case for default as well as styles.
+Why? The problem with ditching sub-styles entirely is I don't see how to consistently and elegantly handle the `caps` case for default as well as styles. `cite:/Text` is obvious and elegant enough, but how do you do the same thing for default?
 
 ## Caveats
 
