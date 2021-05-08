@@ -29,7 +29,7 @@ Can be appended to the above styles as a way to handle some of the natbib and bi
 TBD: if this is supported, and if yes, what the model and syntax; two options:
 
 1. a list (in the branch code, currently slash-delimited; so `cite/text/caps`)
-2. a string (`cite/caps+full` or shortcut of `cite/c+f`)
+2. a string (`cite/caps+full` or shortcut of `cite/c+f`, where the sub-style is the string "c+f")
 
 ## Caveats
 
