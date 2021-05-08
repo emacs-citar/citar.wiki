@@ -22,11 +22,14 @@ While this is less-flexible than biblatex, for example, it's simpler for the use
 
 Can be appended to the above styles as a way to handle some of the natbib and biblatex variants, without an explosion of styles. This includes the default style, which would result in `[cite//alt:@doe]`.
 
-- alt (removes citation enclosing punctuation; for example `cite:locators/alt` -> biblatex `\notecite`)
+- alt (removes citation enclosing punctuation; for example `cite:locators/alt` -> biblatex `\notecite`); I think "bare" would be more clear?
 - full (rather than shortened, author list; for example `\citet*`)
-- caps (force initial capitalization?)
+- caps (force initial capitalization)
 
-TBD: if this is supported, and if yes, what the model and syntax (flat strings vs a delimited list).
+TBD: if this is supported, and if yes, what the model and syntax; two options:
+
+1. a list (in the branch code, currently slash-delimited; so `cite/text/caps`)
+2. a string (`cite/caps+full`)
 
 ## Caveats
 
