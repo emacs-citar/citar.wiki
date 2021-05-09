@@ -47,7 +47,7 @@ A convention to append something like these to the list of core styles:
 Could either be as:
 
 1. a simple string sub-style `[cite:/t/c+f:...]`
-2. no sub-styles at all; just have `[cite/text+caps-full:...]`
+2. no sub-styles at all; just have `[cite/text+caps-full:...]`, or with shortcuts `[cite/t+c-f:...]`
 
 ## Caveats
 
