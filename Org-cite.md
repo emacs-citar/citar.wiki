@@ -48,11 +48,3 @@ Could either be as:
 
 1. a simple string sub-style `[cite/text/caps+full:...]`, where sub-style is the string "caps+full"; short cut would be something like `[cite:/t/c+f:...]`
 2. no sub-styles at all; just have `[cite/text+caps-full:...]`, or with shortcuts `[cite/t+c-f:...]`
-
-## Caveats
-
-Not all styles and sub-styles are relevant to all intermediate output formats or final output styles.
-
-- in `text/alt` the sub-style overrides the style, at least in author-date citation styles
-- in `year/caps` the sub-style has no effect
-- etc (todo)
