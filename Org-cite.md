@@ -20,7 +20,7 @@ While this is less-flexible than biblatex, for example, it's simpler for the use
 
 ## Variants
 
-A number of citation system allow styles variants; for example, dropping enclosing punctuation to integrate the full citation in text.
+A number of citation systems allow styles variants; for example, dropping enclosing punctuation to integrate the full citation in text.
 
 - ~alt~ **bare** (b) (removes citation enclosing punctuation; for example `cite:locators/alt` -> biblatex `\notecite`)
 - **full** (f) (rather than shortened, author list; for example `\citet*`)
