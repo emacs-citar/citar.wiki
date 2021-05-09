@@ -18,29 +18,36 @@ Note that CSL implementations like `citeproc-el` are based around biblatex autoc
 The CSL style controls how the default cite command is formatted. 
 While this is less-flexible than biblatex, for example, it's simpler for the user, as you use the same base command regardless of whether you are using an author-date, numeric, or note-based style.
 
-## Sub-styles
+## Variants
 
-Can be appended to the above styles as a way to handle some of the natbib and biblatex variants, without an explosion of styles. This includes the default style, which would result in `[cite//alt:@doe]`.
+A number of citation system allow styles variants; for example, dropping enclosing punctuation to integrate the full citation in text.
 
-- alt (removes citation enclosing punctuation; for example `cite:locators/alt` -> biblatex `\notecite`); **I think "bare" would be more clear?**
-- full (rather than shortened, author list; for example `\citet*`)
-- caps (force initial capitalization)
+- ~alt~ **bare** (b) (removes citation enclosing punctuation; for example `cite:locators/alt` -> biblatex `\notecite`)
+- **full** (f) (rather than shortened, author list; for example `\citet*`)
+- **caps** (c) (force initial capitalization)
 
-TBD: if this is supported, and if yes, what the model and syntax; two options:
+TBD: exactly how this is supported.
 
-1. a list (in the branch code, currently slash-delimited; so `cite/text/caps`)
-2. a string (`cite/caps+full` or shortcut of `cite/c+f`, where the sub-style is the string "c+f")
+### Sub-style option
 
-My (Bruce) suggestion; allow 2, with the following:
+Currently in the branch, sub-styles are full input parameters, delimited with a slash `[cite:/text/caps:...]`.
 
-- `bare` (`b`)
-- `caps` (`c`)
-- `full` (`f`)
-- `bare+caps` (`b+c`)
-- `bare+caps+full` (`b+c+f`)
-- `caps+full` (`c+f`)
+### Simple option
 
-Why? The problem with ditching sub-styles entirely is I don't see how to consistently and elegantly handle the `caps` case for default as well as styles. `cite:/Text` is obvious and elegant enough, but how do you do the same thing for default?
+A convention to append something like this to the list of core styles:
+
+- **bare** (b)
+- **caps** (c)
+- **full** (f)
+- **bare-caps** (b+c)
+- **bare-full** (b+f)
+- **bare-caps-full** (b+c+f)
+- **caps-full** (c+f)
+
+Could either be as:
+
+1. a simple string sub-style `[cite:/t/c+f:...]`
+2. no sub-styles at all; just have `[cite/text+caps-full:...]`
 
 ## Caveats
 
