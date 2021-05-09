@@ -34,7 +34,7 @@ Currently in the branch, sub-styles are full input parameters, delimited with a 
 
 ### Simple option
 
-A convention to append something like this to the list of core styles:
+A convention to append something like these to the list of core styles:
 
 - **bare** (b)
 - **caps** (c)
