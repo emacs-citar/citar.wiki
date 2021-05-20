@@ -22,11 +22,9 @@ While this is less-flexible than biblatex, for example, it's simpler for the use
 
 A number of citation systems allow styles variants; for example, dropping enclosing punctuation to integrate the full citation in text.
 
-- ~alt~ **bare** (b) (removes citation enclosing punctuation; for example `cite:locators/bare` -> biblatex `\notecite`)
+- **bare** (b) (removes citation enclosing punctuation; for example `cite:locators/bare` -> biblatex `\notecite`)
 - **full** (f) (rather than shortened, author list; for example `\citet*`)
 - **caps** (c) (force initial capitalization)
-
-TBD: exactly how this is supported.
 
 ### Sub-style option
 
