@@ -25,3 +25,5 @@ A number of citation systems allow styles variants; for example, dropping enclos
 - **bare** (b) (removes citation enclosing punctuation; for example `cite:locators/bare` -> biblatex `\notecite`)
 - **full** (f) (rather than shortened, author list; for example `\citet*`)
 - **caps** (c) (force initial capitalization)
+
+[ADD ANOTHER TABLE HERE?]
