@@ -10,16 +10,18 @@ If you come from `helm-bibtex` or `ivy-bibtex` and crave a shorter entry point, 
 
 ## Proactive reloading of library
 
-This is a feature included out of box in `ivy-bibtex` and `helm-bibtex`, but I have elected to leave it out for now at least, hoping we can find a better solution.
+This is a feature included out-of-box in `ivy-bibtex` and `helm-bibtex`, but I have elected to leave it out for now at least, hoping we can find a better solution.
 
 The README includes a section on this. 
 If you have other setups you use, put them here.
 
-Note: it seems to me a solution based on [watchexec](https://github.com/watchexec/watchexec) might be better/easier. I just noticed `straight.el` uses this in its [watcher script](https://github.com/raxod502/straight.el/tree/master/watcher).
+Note: it seems to me a solution based on [watchexec](https://github.com/watchexec/watchexec) might be better/easier. I just noticed `straight.el` uses this in its [watcher script](https://github.com/raxod502/straight.el/tree/master/watcher). For example, this should work:
 
-### Automating path watches
+``` console
+watchexec -e bib emacs --batch --eval "(require 'server)" --eval "(bibtex-actions-refresh)" 2>/dev/null
+```
 
-Possible script. Feel to improve this (there may be some ideas in [this file](https://github.com/raxod502/straight.el/pull/694/files#diff-caa16b4cb26e6340d33e2ece7841ac167be2fd3797a060ba41f2c16e62b181fc)?):
+Here's a possible elisp script. Feel to improve this (there may be some ideas in [this file](https://github.com/raxod502/straight.el/pull/694/files#diff-caa16b4cb26e6340d33e2ece7841ac167be2fd3797a060ba41f2c16e62b181fc)?):
 
 ``` elisp
 (defun my/add-bib-watches (paths)
