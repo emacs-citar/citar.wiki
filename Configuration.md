@@ -15,10 +15,10 @@ This is a feature included out-of-box in `ivy-bibtex` and `helm-bibtex`, but I h
 The README includes a section on this. 
 If you have other setups you use, put them here.
 
-Note: it seems to me a solution based on [watchexec](https://github.com/watchexec/watchexec) might be better/easier. I just noticed `straight.el` uses this in its [watcher script](https://github.com/raxod502/straight.el/tree/master/watcher). For example, this should work, assuming you run it from the directory that holds your bib files, and you want all of them watched:
+Note: it seems to me a solution based on [watchexec](https://github.com/watchexec/watchexec) might be better/easier. I just noticed `straight.el` uses this in its [watcher script](https://github.com/raxod502/straight.el/tree/master/watcher). For example, this should work if you are using the emacs daemon, running it from the directory that holds your bib files, and you want all of them watched:
 
 ``` console
-watchexec -e bib emacs --batch --eval "(require 'server)" --eval "(bibtex-actions-refresh)" 2>/dev/null
+watchexec -e bib emacsclient --eval "(bibtex-actions-refresh)" 2>/dev/null
 ```
 
 Here's a possible elisp script. Feel to improve this (there may be some ideas in [this file](https://github.com/raxod502/straight.el/pull/694/files#diff-caa16b4cb26e6340d33e2ece7841ac167be2fd3797a060ba41f2c16e62b181fc)?):
