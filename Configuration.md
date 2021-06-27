@@ -15,7 +15,7 @@ This is a feature included out-of-box in `ivy-bibtex` and `helm-bibtex`, but I h
 The README includes a section on this. 
 If you have other setups you use, put them here.
 
-Note: it seems to me a solution based on [watchexec](https://github.com/watchexec/watchexec) might be better/easier. I just noticed `straight.el` uses this in its [watcher script](https://github.com/raxod502/straight.el/tree/master/watcher). For example, this should work:
+Note: it seems to me a solution based on [watchexec](https://github.com/watchexec/watchexec) might be better/easier. I just noticed `straight.el` uses this in its [watcher script](https://github.com/raxod502/straight.el/tree/master/watcher). For example, this should work, assuming you run it from the directory that holds your bib files, and you want all of them watched:
 
 ``` console
 watchexec -e bib emacs --batch --eval "(require 'server)" --eval "(bibtex-actions-refresh)" 2>/dev/null
