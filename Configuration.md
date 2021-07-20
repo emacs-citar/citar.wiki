@@ -12,7 +12,7 @@ If you come from `helm-bibtex` or `ivy-bibtex` and crave a shorter entry point, 
 
 This is a feature included out-of-box in `ivy-bibtex` and `helm-bibtex`, but I have elected to leave it out for now at least, hoping we can find a better solution.
 
-The README includes a section on this. 
+The README [includes a section on this](https://github.com/bdarcus/bibtex-actions/#refreshing-the-library-display). 
 If you have other setups you use, put them here.
 
 Note: it seems to me a solution based on [watchexec](https://github.com/watchexec/watchexec) might be better/easier. I just noticed `straight.el` uses this in its [watcher script](https://github.com/raxod502/straight.el/tree/master/watcher). For example, this should work if you are using the emacs daemon, running it from the directory that holds your bib files, and you want all of them watched:
