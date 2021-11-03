@@ -1,3 +1,5 @@
+Summary of diverse Emacs bibliographic and citation packages.
+
 ## Frontends
 
 * citar (frontend, latex/markdown/org, uses org-cite for org, based on parsebib and bibtex-completion. in flux, bibtex-completion will be removed)
