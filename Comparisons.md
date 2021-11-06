@@ -1,4 +1,17 @@
-Summary of diverse Emacs bibliographic and citation packages.
+# Citar in context
+
+Citar started off as a package called bibtex-actions, which was a front-end to bibtex-completion.
+As such, it was very similar to ivy-bibtex and helm-bibtex, except using completing-read behind-the-scenes.
+
+Over time, the package has become increasingly decoupled from bibtex-completion, and will soon be completely independent of it.
+
+In comparison, citar:
+
+- favors built-in functions and libraries like `seq`, `dolist` and `string` over separate packages like dash
+- decouples formatting from caching from cache updating
+- prioritizes org-cite for org, and pandoc for markdown
+
+# Summary of diverse Emacs bibliographic and citation packages
 
 ## Frontends
 
