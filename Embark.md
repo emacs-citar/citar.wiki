@@ -5,7 +5,7 @@ This command allows you to take the input you use for one command, but pipe it t
 That can be used to configure the "fallback" behavior you see in `helm-bibtex` and `ivy-bibtex`.
 
 In order to configure that, you use a keymap, just as with `embark-act`.
-Here's an example for `biblio` lookup services, which will be available if you are using `citar-open-library-files`:
+Here's an example for `biblio` lookup services, which in this case will be available if you are using `citar-open-library-files`:
 
 ```elisp
 ;; define the keymap
