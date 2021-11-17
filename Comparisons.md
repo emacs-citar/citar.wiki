@@ -7,9 +7,9 @@ Over time, the package has become increasingly decoupled from bibtex-completion,
 
 In comparison, citar:
 
+- focuses on org-cite for org, and pandoc for markdown
 - favors built-in functions and libraries like `seq`, `dolist` and `string` over separate packages like dash
 - decouples formatting from caching from cache updating
-- focuses on org-cite for org, and pandoc for markdown
 
 # Summary of diverse Emacs bibliographic and citation packages
 
