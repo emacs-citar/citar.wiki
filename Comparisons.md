@@ -8,6 +8,7 @@ Over time, the package has become increasingly decoupled from bibtex-completion,
 In comparison, citar:
 
 - focuses on org-cite for org, and pandoc for markdown
+- while offering no hard dependency on it, provides robust support for Embark but contextual actions in minibuffer and buffer
 - favors built-in functions and libraries like `seq`, `dolist` and `string` over separate packages like dash
 - decouples formatting from caching from cache updating from actions, and so is more flexible from a development POV
 
