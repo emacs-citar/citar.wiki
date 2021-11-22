@@ -21,7 +21,7 @@ In comparison, citar:
 * ivy-bibtex, helm-bibtex, consult-bibtex (frontends to bibtex-completion, latex/markdown/org and more, does not currently provide org-cite processors)
 * bibtex-completion (middleware, based on parsebib and biblio)
 * org-ref (frontend, only org, does not use org-cite, based on bibtex-completion/parsebib/citeproc)
-* org-ref-cite (org-ref rebased on org-cite; unclear future)
+* org-ref-cite (org-ref citation support rewritten for org-cite; unclear future)
 * org-roam-bibtex (org-roam/org-ref integration)
 * ebib (bibtex/biblatex editor without having to edit the raw .bib files)
 
