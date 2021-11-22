@@ -17,8 +17,8 @@ In comparison, citar:
 
 ## Frontends
 
-* citar (frontend, latex/markdown/org, uses org-cite for org, based on parsebib and bibtex-completion. in flux, bibtex-completion will be removed)
-* ivy-bibtex, helm-bibtex, consult-bibtex (frontends to bibtex-completion, latex/markdown/org and more, does not use org-cite)
+* citar (frontend, latex/markdown/org, uses org-cite for org, based on parsebib)
+* ivy-bibtex, helm-bibtex, consult-bibtex (frontends to bibtex-completion, latex/markdown/org and more, does not currently provide org-cite processors)
 * bibtex-completion (middleware, based on parsebib and biblio)
 * org-ref (frontend, only org, does not use org-cite, based on bibtex-completion/parsebib/citeproc)
 * org-ref-cite (org-ref rebased on org-cite; unclear future)
