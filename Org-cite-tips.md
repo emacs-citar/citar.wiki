@@ -28,6 +28,6 @@ But if you're a hardcore latex users who really would prefer to see the natbib o
 
 (defun my/citar-natbib-style-choose ()
   (let ((choice
-          (completing-read prompt cmd-style)))
+          (completing-read "natbib command: " cmd-style)))
     (cdr (assoc choice cmd-style))))
 ```
