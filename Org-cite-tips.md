@@ -12,3 +12,22 @@ Some text here. [cite/n:@*]
 
 #+print_bibliography:
 ```
+
+# UI config
+
+## A completion UI with latex commands
+
+The default style editing UI should be self-explanatory enough, and I have plans to improve it in time.
+But if you're a hardcore latex users who really would prefer to see the natbib or biblatex commands in the completion UI, you can do something like this:
+
+```elisp
+(defvar cmd-style
+  '(("citet"  . "/t")
+    ("citep" . "/")
+    ("Citet" . "/t/c")))
+
+(defun my/citar-natbib-style-choose ()
+  (let ((choice
+          (completing-read prompt cmd-style)))
+    (cdr (assoc choice cmd-style))))
+```
