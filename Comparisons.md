@@ -17,7 +17,7 @@ In comparison to org-ref, citar:
 
 - per above, is not limited to org, and in org, only supports org-cite
 - [does not, and will not, support cross-references](https://github.com/bdarcus/citar/issues/427)
-- does not provide biblio etc lookup functionality (and likely won't; see [Embark](https://github.com/bdarcus/citar/wiki/Embark) for example of how to use `embark-collect` to do something similar)
+- does not provide biblio etc lookup functionality (and likely won't; see [how to use embark-collect to do something similar](https://github.com/bdarcus/citar/wiki/Embark#embark-become))
 
 # Summary of diverse Emacs bibliographic and citation packages
 
