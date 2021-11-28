@@ -5,13 +5,19 @@ As such, it was very similar to ivy-bibtex and helm-bibtex, except using complet
 
 Over time, the package has become increasingly decoupled from bibtex-completion, so it is now independent of it.
 
-In comparison, citar:
+In comparison to those package, citar:
 
 - focuses on org-cite for org, and pandoc for markdown
 - while offering no hard dependency on it, provides robust support for Embark to provide contextual actions in the minibuffer and buffer
 - an "adapter" system for different major modes that integrates with the Embark support, to provide consistent functionality (including `embark-act` at point) across those different modes
 - favors built-in functions and libraries like `seq`, `dolist` and `string` over separate packages like dash
 - decouples formatting from caching from cache updating from actions, and so is more flexible from a development POV
+
+In comparison to org-ref, citar:
+
+- per above, is not limited to org, and in org, only supports org-cite
+- [does not, and will not, support cross-references](https://github.com/bdarcus/citar/issues/427)
+- does not provide biblio etc lookup functionality (and likely won't; see [Embark](https://github.com/bdarcus/citar/wiki/Embark) for example of how to use `embark-collect` to do something similar)
 
 # Summary of diverse Emacs bibliographic and citation packages
 
