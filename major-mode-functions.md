@@ -11,8 +11,8 @@ Here's an example using the org-ref v3 syntax:
 
 Since you presumably only need this when using org-ref, we remove many of the functions here, and just include these:
 ```elisp
- citar-major-mode-functions
+ (setq citar-major-mode-functions
   '(((org-mode) .
      ((local-bib-files . citar-org-local-bib-files)
-      (insert-citation . my/org-ref-insert)))
+      (insert-citation . my/org-ref-insert))))
 ```
