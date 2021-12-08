@@ -6,25 +6,6 @@ Bind the keymap to `embark-act` like so:
 (add-to-list 'embark-keymap-alist '(bib-reference . citar-map))
 ```
 
-## A single "entry" command?
-
-A flat list of standard Emacs commands plus Embark gives a lot of flexibility.
-
-If you come from `helm-bibtex` or `ivy-bibtex` and crave a shorter entry point, however, the simple solution is to define an alias to what you'd like to be your default command; like:
-
-``` elisp
-(defalias 'my/cite 'citar-insert-citation)
-```
-
-## tablist-mode
-
-For marking candidates in the `embark-collect` buffer. 
-TODO Still need code to bind this to embark.
-
-## ` embark-collect-direct-action-minor-mode`
-
-This allows you to bypass the `embark-act` command and invoke actions directly within a collect buffer.
-
 ## `embark-become`
 
 This command allows you to take the input you use for one command, but pipe it to another.
@@ -52,3 +33,22 @@ Here's an example for `biblio` lookup services, which in this case will be avail
 ;; tell embark about the keymap
 (add-to-list 'embark-become-keymaps 'my-citar-embark-become-map)
 ```
+
+## A single "entry" command?
+
+A flat list of standard Emacs commands plus Embark gives a lot of flexibility.
+
+If you come from `helm-bibtex` or `ivy-bibtex` and crave a shorter entry point, however, the simple solution is to define an alias to what you'd like to be your default command; like:
+
+``` elisp
+(defalias 'my/cite 'citar-insert-citation)
+```
+
+## tablist-mode
+
+For marking candidates in the `embark-collect` buffer. 
+TODO Still need code to bind this to embark.
+
+## ` embark-collect-direct-action-minor-mode`
+
+This allows you to bypass the `embark-act` command and invoke actions directly within a collect buffer.
