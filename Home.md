@@ -1,4 +1,4 @@
-Welcome to the bibtex-actions wiki!
+Welcome to the Citar wiki!
 
 Citar is designed around the default `completing-read-multiple` emacs API, to exploit a new generation of packages built around the same; specifically:
 
