@@ -20,5 +20,5 @@ If you run this and select candidates, this will pass the list of any associated
     (pdf-occur-search files string t)))
 
 ;; with this, you can exploit embark's multitarget actions, so that you can run `embark-act-all`
-(add-to-list 'embark-multitarget-actions #'bd/search-pdf-contents)
+(add-to-list 'embark-multitarget-actions #'ex/search-pdf-contents)
 ```
