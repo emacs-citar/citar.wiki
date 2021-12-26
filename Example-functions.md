@@ -24,7 +24,7 @@ If you run `embark-act-all` on a filtered candidate list, it will pass the files
 
 ### Add metadata to PDF files
 
-This function will use the metadata from the entries and updated the PDF file metadata.
+This function will use the metadata from the entry and updated the PDF file metadata.
 
 ```emacs-lisp
 (defun ex/update-pdf-metadata (key-entry)
