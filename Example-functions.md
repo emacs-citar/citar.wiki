@@ -21,3 +21,24 @@ If you run `embark-act-all` on a filtered candidate list, it will pass the files
 ;; with this, you can exploit embark's multitarget actions, so that you can run `embark-act-all`
 (add-to-list 'embark-multitarget-actions #'ex/search-pdf-contents)
 ```
+
+### Add metadata to PDF files
+
+This function will use the metadata from the entries and updated the PDF file metadata.
+
+```emacs-lisp
+(defun ex/update-pdf-metadata (key-entry)
+  "Add/update metadata of PDF for KEY-ENTRY."
+  (interactive (list (citar-select-ref)))
+  (let* ((entry (cdr key-entry))
+         (key (car key-entry))
+         (file (car (citar-file--files-for-entry
+                     key
+                     entry
+                     citar-library-paths
+                     '("pdf"))))
+         (title (citar-clean-string (citar-get-value 'title entry)))
+         (author (citar-get-value 'author entry)))
+    (call-process-shell-command
+     (concat "exiftool -Title='" title "' -Author='" author "' " file))))
+```
