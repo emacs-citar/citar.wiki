@@ -67,7 +67,7 @@ URL."
          (extension (file-name-extension path))
          (file-path
           (expand-file-name
-           (concat key "." extension))))
+           (concat key "." extension)))) ; FIX
     (cond
      (buffer
       (with-current-buffer buffer (write-file file-path t)))
@@ -81,5 +81,5 @@ URL."
   (interactive (list (citar-select-ref
                       :rebuild-cache current-prefix-arg)))
    (citar--add-file-to-library
-    (citar--extract-keys key-entry)))
+    (citar--extract-keys key-entry))) ; FIX
 ```
