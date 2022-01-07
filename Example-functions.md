@@ -54,25 +54,21 @@ URL."
           (char-to-string
            (read-char-choice
             "Add file from [b]uffer, [f]ile, or [u]rl? " '(?b ?f ?u))))
-         (buffer (when (string= source "b")
-                   (read-buffer-to-switch "Add file buffer: ")))
-         (file (when (string= source "f")
-                 (expand-file-name (read-file-name "Add file: " nil nil t))))
-         (url (when (string= source "u")
-                (read-string "Add file URL: ")))
-         (path citar-library-paths)
-         (path (if (cdr path)
-                   (completing-read "Add file to: " path nil t)
-                 (car path)))
-         (extension (file-name-extension path))
+         (directory (if (cdr citar-library-paths)
+                        (completing-read "Directory: " citar-library-paths)
+                      (car citar-library-paths)))
          (file-path
-          (expand-file-name
-           (concat key "." extension)))) ; FIX
-    (cond
-     (buffer
-      (with-current-buffer buffer (write-file file-path t)))
-     (file (copy-file file file-path 1))
-     (url (url-copy-file url file-path 1)))))
+          (file-name-concat directory (concat key ".pdf")))) ; FIX so don't hardcode extension
+    (pcase source
+      ("b"
+       (with-current-buffer (read-buffer-to-switch "Add file buffer: ")
+         (write-file file-path))) ; FIX add library path
+      ("f"
+       (copy-file
+        (expand-file-name
+         (read-file-name "Add file: " nil nil t)) file-path))
+      ("u"
+       (url-copy-file (read-string "Add file URL: ") file-path)))))
 
 (defun citar-add-file-to-library (key-entry)
   "Add a file to the library for KEY-ENTRY.
@@ -80,6 +76,5 @@ The FILE can be added either from an open buffer, a file, or a
 URL."
   (interactive (list (citar-select-ref
                       :rebuild-cache current-prefix-arg)))
-   (citar--add-file-to-library
-    (citar--extract-keys key-entry))) ; FIX
+   (citar--add-file-to-library (car key-entry)))
 ```
