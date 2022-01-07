@@ -78,7 +78,7 @@ URL."
   "Add a file to the library for KEY-ENTRY.
 The FILE can be added either from an open buffer, a file, or a
 URL."
-  (interactive (list (citar-select-refs
+  (interactive (list (citar-select-ref
                       :rebuild-cache current-prefix-arg)))
    (citar--add-file-to-library
     (citar--extract-keys key-entry)))
