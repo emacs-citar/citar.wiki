@@ -62,7 +62,7 @@ URL."
     (pcase source
       ("b"
        (with-current-buffer (read-buffer-to-switch "Add file buffer: ")
-         (write-file file-path))) ; FIX add library path
+         (write-file file-path)))
       ("f"
        (copy-file
         (expand-file-name
