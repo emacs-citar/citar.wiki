@@ -51,8 +51,8 @@ Alternatively, in order to make use of the 'editor' field when the 'author' fiel
 
 (defun ex/update-pdf-metadata-alt (key-entry)
   "Add/update metadata of PDF for KEY-ENTRY."
-  (interactive (list (citar-select-ref)))
-(let* ((entry (cdr key-entry))
+(interactive (list (citar-select-ref)))
+  (let* ((entry (cdr key-entry))
          (key (car key-entry))
          (file (car (citar-file--files-for-entry
                      key
@@ -65,12 +65,12 @@ Alternatively, in order to make use of the 'editor' field when the 'author' fiel
                         (citar-get-value 'author entry))
                         ((citar-has-a-value '(editor) entry)
                          (concat (citar-get-value 'editor entry) " (ed.)")))))
-  (if (bound-and-true-p file)
+    (if (not file)
+        (print (format "I could not find an PDF file associated with \'%s\'" key))
       (progn
-          (copy-file file my/bib-library-backup-path 1)
-          (call-process-shell-command
-           (concat "exiftool -overwrite_original_in_place -Title='" title "' -Author='" author "' " file)))
-    (print (format "I could not find a file for %s" key)))))
+        (copy-file file my/bib-library-backup-path 1)
+        (call-process-shell-command
+         (concat "exiftool -overwrite_original_in_place -Title='" title "' -Author='" author "' " file))))))
 ```
 
 ### Add file to library
