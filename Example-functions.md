@@ -50,27 +50,27 @@ Alternatively, in order to make use of the 'editor' field when the 'author' fiel
 (defvar ex/citar-library-backup-path "/path/to/library/backup")
 
 (defun ex/update-pdf-metadata-alt (key-entry)
-  "Add/update metadata of PDF for KEY-ENTRY.\n Adapted from citar's wiki"
+  "Add/update metadata of PDF for KEY-ENTRY."
   (interactive (list (citar-select-ref)))
-  (let* ((entry (cdr key-entry))
+(let* ((entry (cdr key-entry))
          (key (car key-entry))
          (file (car (citar-file--files-for-entry
                      key
                      entry
                      citar-library-paths
                      '("pdf"))))
+         (nofile nil)
          (title (citar-clean-string (citar-get-value 'title entry)))
          (author (cond ((citar-has-a-value '(author) entry)
                         (citar-get-value 'author entry))
                         ((citar-has-a-value '(editor) entry)
                          (concat (citar-get-value 'editor entry) " (ed.)")))))
-    (if (bound-and-true-p file)
-        (progn
-          (copy-file file my/citar-library-backup-path 1)
+  (if (bound-and-true-p file)
+      (progn
+          (copy-file file my/bib-library-backup-path 1)
           (call-process-shell-command
            (concat "exiftool -overwrite_original_in_place -Title='" title "' -Author='" author "' " file)))
-      (print (format "I could not find a file associated with %s" key)))))
-
+    (print (format "I could not find a file for %s" key)))))
 ```
 
 ### Add file to library
