@@ -1,10 +1,10 @@
 # Using Citar in Bibtex files with Embark
 
-To use Citar on bibtex entries in `.bib`{.verbatim} files, we can
+To use Citar on bibtex entries in `.bib` files, we can
 leverage Embark.
 
 First we create a finder for Embark. This ensures that
-`embark-act`{.verbatim} will recognize the bibtex keys.
+`embark-act` will recognize the bibtex keys.
 
 ```emacs-lisp
 (defun bibtex-key-embark ()  
@@ -30,4 +30,4 @@ this Embark type.
   (add-to-list 'embark-keymap-alist '(bibtex-key . bibtex-key-embark-map)))
 ```
 
-That's it!
+That's it! Now simply call `embark-act` on a bibtex entry, and use the new keybindings to use Citar.
