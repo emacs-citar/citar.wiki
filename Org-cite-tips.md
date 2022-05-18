@@ -31,3 +31,5 @@ But if you're a hardcore latex users who really would prefer to see the natbib o
           (completing-read "natbib command: " cmd-style)))
     (cdr (assoc choice cmd-style))))
 ```
+
+![image](https://user-images.githubusercontent.com/1134/169092406-46f48af7-df4b-4c6a-97cd-496f35eb7eb3.png)
