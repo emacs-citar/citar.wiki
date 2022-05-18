@@ -1,5 +1,27 @@
 # Custom note functions
 
+## Org-Roam
+
+This is adapted from [Jethro Kuan's example](https://jethrokuan.github.io/org-roam-guide/#orgc48eb0d).
+
+```elisp
+(defun my/citar-org-roam-notes-function (citekey entry _)
+  (let ((title (citar--format-entry-no-widths entry
+                                              "${author editor} :: ${title}")))
+    (org-roam-capture- :templates
+                       '(("r" "reference" plain "%?" :if-new
+                          (file+head "reference/${citekey}.org"
+                           ":PROPERTIES:
+:ROAM_REFS: [cite:@${citekey}]
+:END:
+#+title: ${title}\n")
+                          :immediate-finish t
+                          :unnarrowed t))
+                       :info (list :citekey citekey)
+                       :node (org-roam-node-create :title title)
+                       :props '(:finalize find-file))))
+```
+
 ## Org
 
 
