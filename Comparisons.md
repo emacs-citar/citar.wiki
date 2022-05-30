@@ -15,7 +15,7 @@ In comparison to those package, citar:
 - has seamless support for local and global bibliographic file caching
 - decouples formatting from caching from cache updating from actions, and so is more flexible from a user configuration and development POV
 
-In comparison to org-ref, citar:
+In comparison to org-ref, citar is both more general, and more focused and modular:
 
 - per above, is not limited to org, and in org, only supports org-cite
 - [does not, and will not, support cross-references](https://github.com/bdarcus/citar/issues/427)
