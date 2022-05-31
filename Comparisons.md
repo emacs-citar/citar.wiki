@@ -21,7 +21,7 @@ In comparison to org-ref, citar is both more general, and more focused and modul
 - [does not, and will not, support cross-references](https://github.com/bdarcus/citar/issues/427)
 - does not provide biblio etc lookup functionality (and likely won't; see [how to use embark-collect to do something similar](https://github.com/bdarcus/citar/wiki/Embark#embark-become))
 
-More generally, the creator and maintainer here works at the border of the social sciences and humanities, while most software is developed by scientists. We tend to deal with a wider range of reference types and document formats, so the design of citar reflects those priorities.
+More generally, the creator and maintainer here works at the border of the social sciences and humanities, while most software is developed by scientists. We tend to deal with a wider range of reference types and document formats, so the design of citar reflects those priorities (though most of the contributors have been scientists, so should reflect their needs too!).
 
 # Summary of diverse Emacs bibliographic and citation packages
 
