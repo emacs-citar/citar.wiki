@@ -13,7 +13,6 @@ In comparison to those package, `citar`:
 - an "adapter" system for different major modes, that integrates with the Embark support, provides consistent functionality (including `embark-act` at point) across those different modes
 - favors built-in functions and libraries like `seq`, `dolist` and `string` over separate packages like dash and s
 - has seamless support for local and global bibliographic file caching
-- decouples formatting from caching from cache updating from actions, and so is more flexible from a user configuration and development POV
 
 In comparison to `org-ref`, `citar` is both more general, and more focused and modular:
 
