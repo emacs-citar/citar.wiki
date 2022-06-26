@@ -27,22 +27,22 @@ More generally, the creator and maintainer here works at the border of the socia
 
 ## Frontends
 
-* citar (frontend, latex/markdown/org, uses org-cite for org, based on parsebib)
-* ivy-bibtex, helm-bibtex, consult-bibtex (frontends to bibtex-completion, latex/markdown/org and more, does not currently provide org-cite processors)
-* bibtex-completion (middleware, based on parsebib and biblio)
-* org-ref (frontend, only org, does not use org-cite, based on bibtex-completion/parsebib/citeproc)
-* org-ref-cite (org-ref citation support rewritten for org-cite; unclear future)
-* org-roam-bibtex (org-roam/org-ref integration)
-* ebib (bibtex/biblatex editor without having to edit the raw .bib files)
+* `citar` (frontend, latex/markdown/org, uses org-cite for org, based on parsebib)
+* `ivy-bibtex`, `helm-bibtex`, `consult-bibtex` (frontends to `bibtex-completion`, latex/markdown/org and more, does not currently provide org-cite processors)
+* `bibtex-completion` (middleware, based on `parsebib` and `biblio`)
+* `org-ref` (frontend, only org, does not use org-cite, based on `bibtex-completion`/`parsebib`/`citeproc`)
+* `org-ref-cite` (org-ref citation support rewritten for `org-cite`; unclear future)
+* `org-roam-bibtex` (`org-roam`/`org-ref` integration)
+* `ebib` (bibtex/biblatex editor without having to edit the raw .bib files)
 
 ## Parsing/formatting of bibliographic databases
 
-* citeproc (formatter for csl. Dependency of org-cite oc-csl.el)
-* citeproc-org (citeproc integration for org, replaced by org-cite oc.el and org-ref v3)
-* parsebib (parser for bibtex, biblatex, csl-json, small library)
-* org-cite oc.el (replaces citeproc-org)
+* `citeproc` (formatter for csl. Dependency of org-cite oc-csl.el)
+* `citeproc-org` (citeproc integration for org, replaced by org-cite oc.el and org-ref v3)
+* `parsebib` (parser for bibtex, biblatex, csl-json, small library)
+* `org-cite` oc.el (replaces citeproc-org)
 
 ## Retrieval of bibtex entries
 
-* biblio, biblio-core, biblio-bibsonomy (retrieval of bibtex entries from various web sources)
-* bibretrieve, bibslurp, gscholar-bibtex, empos/pyopl (retrieval of bibtex entries from various web sources)
+* `biblio`, `biblio-core`, `biblio-bibsonomy` (retrieval of bibtex entries from various web sources)
+* `bibretrieve`, `bibslurp`, `gscholar-bibtex`, `empos`/`pyopl` (retrieval of bibtex entries from various web sources)
