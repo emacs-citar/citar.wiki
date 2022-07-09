@@ -1,4 +1,4 @@
-If you have one very large library that changes a lot, consider splitting it in two, perhaps with a script like this.
+If you have one very large bibliography file that changes a lot, consider splitting it in two, perhaps with a script like this.
 
 
 ```bash
