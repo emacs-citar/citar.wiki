@@ -4,7 +4,9 @@ If you have one very large library that changes a lot, consider splitting it in 
 ```bash
 #!/bin/bash
 
+# large, changes less frequently
 BIG=library.bib
+# small, changes more frequently
 SMALL=new.bib
 
 # size of small before script actually does anything
@@ -19,3 +21,5 @@ if ((FILESIZE > MAXSIZE)); then
     echo "" > "$SMALL"
 fi
 ```
+
+This will ensure the large file is ideally only parsed once per session, and the small file as needed, which is must faster.
