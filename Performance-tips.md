@@ -14,7 +14,7 @@ MAXSIZE=5000
 FILESIZE=$(stat -c%s "$SMALL")
 
 if ((FILESIZE > MAXSIZE)); then
-    # when $SMALL reaches a certain size, move its content to $BIG
+    # when $SMALL exceeds $MAXSIZE, move its content to $BIG
     cat "$SMALL" >> "$BIG"
     echo "" > "$SMALL"
 fi
