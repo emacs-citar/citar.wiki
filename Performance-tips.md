@@ -22,4 +22,4 @@ if ((FILESIZE > MAXSIZE)); then
 fi
 ```
 
-This will ensure the large file is ideally only parsed once per session, and the small file as needed, which is must faster.
+This will ensure the large file is ideally only parsed once per session, and the small file, which parses much quicker, as needed.
