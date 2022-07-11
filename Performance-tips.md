@@ -1,4 +1,4 @@
-If you have one very large bibliography file that changes a lot, consider splitting it in two, perhaps with a script like this, which automatically moves content from a small to a large file once small reaches a certain size. You can run it as a cron script.
+If you have one very large bibliography file that changes a lot, consider splitting it in two, perhaps with a script like this, which automatically moves content from a small to a large file once small reaches a certain size. You can run it as a `cron` script.
 
 
 ```bash
