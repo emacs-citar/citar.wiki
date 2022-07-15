@@ -108,3 +108,21 @@ URL."
                       :rebuild-cache current-prefix-arg)))
    (citar--add-file-to-library (car key-entry)))
 ```
+
+
+## org-roam-bibtex integration
+If you are using org-roam-bibtex you can use the following function to open the PDF associated with the current heading. 
+
+```emacs-lisp
+(defun my-citar-open-current-pdf ()
+    "Open REFs of the node at point."
+    (interactive)
+    (let ((keys (when-let* ((prop (org-entry-get (point) "ROAM_REFS" t))
+                            (refs (when prop (split-string-and-unquote prop)))
+                            (oc-cites
+                             (seq-map (lambda (ref) (substring ref 7 (- (length ref) 1))) refs)))
+                  oc-cites)))
+      (if keys
+          (citar-open (car keys)) 
+        (user-error "No ROAM_REFS found"))))
+```
