@@ -45,3 +45,4 @@ More generally, the creator and maintainer here works at the border of the socia
 
 * `biblio`, `biblio-core`, `biblio-bibsonomy` (retrieval of bibtex entries from various web sources)
 * `bibretrieve`, `bibslurp`, `gscholar-bibtex`, `empos`/`pyopl` (retrieval of bibtex entries from various web sources)
+* `scholar-import` (retrieval of bibtex entries on browser interface)
