@@ -11,7 +11,7 @@ https://github.com/emacs-citar/citar-org-roam
 
 ## Org-Roam-Bibtex
 
-You can use citar-org-roam to also plugin to org-roam-bibtex, like so:
+You can also use citar-org-roam to also plugin to org-roam-bibtex, like so:
 
 ```elisp
 (require 'citar-org-roam)
