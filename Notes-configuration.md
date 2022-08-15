@@ -1,25 +1,30 @@
-# Custom note functions
+# Custom notes source
 
-## Org-Roam
+Citar 1.0 includes a flexibility notes API. Examples of how to use it.
 
-This is adapted from [Jethro Kuan's example](https://jethrokuan.github.io/org-roam-guide/#orgc48eb0d).
+## Citar-Org-Roam
+
+This small integration package was developed alongside the API.
+
+https://github.com/emacs-citar/citar-org-roam
+
+
+## Org-Roam-Bibtex
+
+You can use citar-org-roam to also plugin to org-roam-bibtex, like so:
 
 ```elisp
-(defun my/citar-org-roam-note-format (citekey entry filepath)
-  (let ((title (citar--format-entry-no-widths entry
-                                              "${author editor} :: ${title}")))
-    (org-roam-capture- :templates
-                       '(("r" "reference" plain "%?" :if-new
-                          (file+head "reference/${citekey}.org" ; FIX how do I use the filepath arg here?
-                           ":PROPERTIES:
-:ROAM_REFS: [cite:@${citekey}]
-:END:
-#+title: ${title}\n")
-                          :immediate-finish t
-                          :unnarrowed t))
-                       :info (list :citekey citekey)
-                       :node (org-roam-node-create :title title)
-                       :props '(:finalize find-file))))
+(require 'citar-org-roam)
+(citar-register-notes-source
+ 'orb-citar-source (list :name "Org-Roam Notes"
+        :category 'org-roam-node
+        :items #'citar-org-roam--get-candidates
+        :hasitems #'citar-org-roam-has-notes
+        :open #'citar-org-roam-open-note
+        :create #'orb-citar-edit-note
+        :annotate #'citar-org-roam--annotate))
+
+(setq citar-notes-source 'orb-citar-source)
 ```
 
 ## Org
