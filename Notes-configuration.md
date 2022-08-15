@@ -1,6 +1,6 @@
 # Custom notes source
 
-Citar 1.0 includes a flexibility notes API. Examples of how to use it.
+Citar 1.0 includes a flexibile notes API. Examples of how to use it.
 
 ## Citar-Org-Roam
 
