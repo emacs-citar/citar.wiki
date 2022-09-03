@@ -7,7 +7,7 @@
       #'my/citar-org-key-at-point)
 
 (defun my/citar-org-key-at-point ()
-  "Return key at point for org-cite citation-reference or citekey."
+  "Return key at point for @citekey in property drawer."
   (or (citar-org-key-at-point)
       (when (and (equal 'node-property (org-element-type (org-element-at-point)))
                  (org-in-regexp (concat "[[:space:]]" org-element-citation-key-re)))
