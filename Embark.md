@@ -1,4 +1,4 @@
-## new embark target finder for bare org citation references (though it's a bit too greedy ATM):
+## new embark target finder for bare org citation references:
 
 ```elisp
 (setf (alist-get
@@ -9,7 +9,7 @@
 (defun my/citar-org-key-at-point ()
   "Return key at point for org-cite citation-reference or citekey."
   (or (citar-org-key-at-point)
-      (when (org-in-regexp org-element-citation-key-re)
+      (when (org-in-regexp (concat "[[:space:]]" org-element-citation-key-re))
         (cons (substring (match-string 0) 1)
               (cons (match-beginning 0)
                     (match-end 0))))))
