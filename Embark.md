@@ -1,4 +1,4 @@
-## new embark target finder for bare org citation references:
+## embark target finder for bare org citation references in property drawers
 
 ```elisp
 (setf (alist-get
