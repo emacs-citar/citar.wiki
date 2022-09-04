@@ -9,7 +9,7 @@
 (defun my/citar-org-key-at-point ()
   "Return key at point for org-cite citation-reference or citekey."
   (or (citar-org-key-at-point)
-      (when (and (equal 'node-property (org-element-type (org-element-at-point)))
+      (when (and (equal (org-element-type (org-element-at-point)) 'node-property)
                  (org-in-regexp (concat "[[:space:]]" org-element-citation-key-re)))
         (cons (substring (match-string 0) 2)
               (cons (match-beginning 0)
