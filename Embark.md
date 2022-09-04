@@ -1,5 +1,7 @@
 ## embark target finder for bare org citation references in property drawers
 
+To be able to run `embark-act` at point within an org property drawer (where citations are not recognized as anything but plain text values), you can add a target finder like so:
+
 ```elisp
 (setf (alist-get
        'key-at-point
