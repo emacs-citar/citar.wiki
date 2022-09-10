@@ -9,7 +9,9 @@ To be able to run `embark-act` at point within an org property drawer (where cit
       #'my/citar-org-key-at-point)
 
 (defun my/citar-org-key-at-point ()
-  "Return key at point for org-cite citation-reference or citekey."
+  "Return citekey at point, when in org property drawer.
+
+Citkey must be formatted as `@key'."
   (or (citar-org-key-at-point)
       (when (and (equal (org-element-type (org-element-at-point)) 'node-property)
                  (org-in-regexp (concat "[[:space:]]" org-element-citation-key-re)))
