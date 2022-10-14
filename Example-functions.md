@@ -68,7 +68,7 @@ Alternatively, in order to make use of the 'editor' field when the 'author' fiel
     (if (not file)
         (print (format "I could not find an PDF file associated with \'%s\'" key))
       (progn
-        (copy-file file my/bib-library-backup-path 1)
+        (copy-file file ex/citar-library-backup-path 1)
         (call-process-shell-command
          (concat "exiftool -overwrite_original_in_place -Title='" title "' -Author='" author "' " file))))))
 ```
