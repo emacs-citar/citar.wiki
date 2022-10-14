@@ -73,41 +73,6 @@ Alternatively, in order to make use of the 'editor' field when the 'author' fiel
          (concat "exiftool -overwrite_original_in_place -Title='" title "' -Author='" author "' " file))))))
 ```
 
-### Add file to library
-
-```elisp
-(defun citar--add-file-to-library (key)
-  "Add a file to the library for KEY.
-The FILE can be added either from an open buffer, a file, or a
-URL."
-  (let* ((source
-          (char-to-string
-           (read-char-choice
-            "Add file from [b]uffer, [f]ile, or [u]rl? " '(?b ?f ?u))))
-         (directory (if (cdr citar-library-paths)
-                        (completing-read "Directory: " citar-library-paths)
-                      (car citar-library-paths)))
-         (file-path
-          (file-name-concat directory (concat key ".pdf")))) ; FIX so don't hardcode extension
-    (pcase source
-      ("b"
-       (with-current-buffer (read-buffer-to-switch "Add file buffer: ")
-         (write-file file-path)))
-      ("f"
-       (copy-file
-        (expand-file-name
-         (read-file-name "Add file: " nil nil t)) file-path))
-      ("u"
-       (url-copy-file (read-string "Add file URL: ") file-path)))))
-
-(defun citar-add-file-to-library (key-entry)
-  "Add a file to the library for KEY-ENTRY.
-The FILE can be added either from an open buffer, a file, or a
-URL."
-  (interactive (list (citar-select-ref
-                      :rebuild-cache current-prefix-arg)))
-   (citar--add-file-to-library (car key-entry)))
-```
 
 
 ## org-roam-bibtex integration
