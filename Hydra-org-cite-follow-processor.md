@@ -3,7 +3,7 @@
 If you would rather not use `embark-act` in the buffer, and prefer hydra, here's how you can create such a processor.
 
 ```elisp
-;;; citar-hydra.el --- Cache functions for citar -*- lexical-binding: t; -*-
+;;; citar-hydra.el --- a hydra menu for citar -*- lexical-binding: t; -*-
 (require 'org-element)
 (require 'pretty-hydra)
 (require 'oc)
