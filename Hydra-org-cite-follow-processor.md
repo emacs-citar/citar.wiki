@@ -26,6 +26,7 @@ If you would rather not use `embark-act` in the buffer, and prefer hydra, here's
 
 (defun citar-hydra-open-note ()
     "A hydra interface to 'citar-open-note'."
+  ;; FIX ME: needs generalization to work with new note API
   (interactive)
   (let ((key (citar-key-at-point)))
     (citar-open-note key)))
