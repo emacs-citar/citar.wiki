@@ -3,6 +3,7 @@
 If you would rather not use `embark-act` in the buffer, and prefer hydra, here's how you can create such a processor.
 
 ```elisp
+;;; citar-hydra.el --- Cache functions for citar -*- lexical-binding: t; -*-
 (require 'org-element)
 (require 'pretty-hydra)
 (require 'oc)
@@ -10,37 +11,37 @@ If you would rather not use `embark-act` in the buffer, and prefer hydra, here's
 (require 'citar-org)
 
 (declare-function 'org-cite-register-processor "ext:oc")
+(declare-function 'citar--library-file-action "ext:citar")
+(declare-function 'citar-open-note "ext:citar")
+(declare-function 'citar-get-entry "ext:citar")
+
 
 ;; define some interactive functions for the hydra
-
-(defun citar-hydra-key-finder ()
-  "Extract key string from reference at point."
-  (cadr (citar-key-at-point)))
 
 (defun citar-hydra-open-entry ()
   "A hydra interface to 'citar-open-entry'."
   (interactive)
-  (citar--open-entry (citar-hydra-key-finder)))
+  (citar--open-entry (citar-key-at-point)
+                     (citar--bibliography-files)))
 
 (defun citar-hydra-open-note ()
-    "A hydra interface to 'citar--open-note'."
+    "A hydra interface to 'citar-open-note'."
   (interactive)
-  (let* ((key (citar-hydra-key-finder))
-         (entry (citar--get-entry key)))
-    (citar--open-note key entry)))
+  (let ((key (citar-key-at-point)))
+    (citar-open-note key)))
 
 (defun citar-hydra-open-library-file ()
   "A hydra interface to 'citar--library-file-action'."
   (interactive)
-  (let* ((key (citar-hydra-key-finder))
-         (entry (citar--get-entry key)))
-    (citar--library-files-action (list (cons key entry)) 'open)))
+  (let* ((key (citar-key-at-point))
+         (entry (citar-get-entry key)))
+    (citar--library-file-action (list (cons key entry)) 'open)))
 
 (defun citar-hydra-open ()
     "A hydra interface to 'citar-open'."
   (interactive)
-  (let* ((key (citar-hydra-key-finder))
-         (entry (citar--get-entry key)))
+  (let* ((key (citar-key-at-point))
+         (entry (citar-get-entry key)))
     (citar-open (list (cons key entry)))))
 
 ;; hydra definition
@@ -70,4 +71,6 @@ DATUM is the org element."
 ;;;###autoload
 (org-cite-register-processor 'citar-hydra
   :follow #'citar-hydra-follow)
+
+;;; citar-hydra.el ends here
 ```
