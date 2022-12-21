@@ -15,7 +15,7 @@ If you would rather not use `embark-act` in the buffer, and prefer hydra, here's
 
 (defun citar-hydra-key-finder ()
   "Extract key string from reference at point."
-  (cadr (citar-key-finder)))
+  (cadr (citar-key-at-point)))
 
 (defun citar-hydra-open-entry ()
   "A hydra interface to 'citar-open-entry'."
