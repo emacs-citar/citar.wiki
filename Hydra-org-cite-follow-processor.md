@@ -34,16 +34,14 @@ If you would rather not use `embark-act` in the buffer, and prefer hydra, here's
 (defun citar-hydra-open-library-file ()
   "A hydra interface to 'citar--library-file-action'."
   (interactive)
-  (let* ((key (citar-key-at-point))
-         (entry (citar-get-entry key)))
-    (citar--library-file-action (list (cons key entry)) 'open)))
+  (let ((key (citar-key-at-point)))
+    (citar--library-file-action key 'open)))
 
 (defun citar-hydra-open ()
     "A hydra interface to 'citar-open'."
   (interactive)
-  (let* ((key (citar-key-at-point))
-         (entry (citar-get-entry key)))
-    (citar-open (list (cons key entry)))))
+  (let ((key (citar-key-at-point)))
+    (citar-open (list key))))
 
 ;; hydra definition
 
