@@ -24,51 +24,27 @@ If you run `embark-act-all` on a filtered candidate list, it will pass the files
 
 ### Add metadata to PDF files
 
-This function will use the metadata from the entry and update the PDF file metadata.
+This function will use the metadata from the entry and update the PDF file metadata. Note that it will make use of the 'editor' field when the 'author' field is empty while also keeping your library free of the backup files that `exiftool` creates by default (backups will be stored in the `ex/citar-library-backup-path`).
 
 ```emacs-lisp
-(defun ex/update-pdf-metadata (key-entry)
-  "Add/update metadata of PDF for KEY-ENTRY."
-  (interactive (list (citar-select-ref)))
-  (let* ((entry (cdr key-entry))
-         (key (car key-entry))
-         (file (car (citar-file--files-for-entry
-                     key
-                     entry
-                     citar-library-paths
-                     '("pdf"))))
-         (title (citar-clean-string (citar-get-value 'title entry)))
-         (author (citar-get-value 'author entry)))
-    (call-process-shell-command
-     (concat "exiftool -Title='" title "' -Author='" author "' " file))))
-```
-
-Alternatively, in order to make use of the 'editor' field when the 'author' field is empty while also keeping your library free of the backup files that `exiftool` creates by default, the following may be of use: 
-
-```el
-
 (defvar ex/citar-library-backup-path "/path/to/library/backup")
 
-(defun ex/update-pdf-metadata-alt (key-entry)
-  "Add/update metadata of PDF for KEY-ENTRY."
+(defun ex/citar-update-pdf-metadata (citekey)
 (interactive (list (citar-select-ref)))
-  (let* ((entry (cdr key-entry))
-         (key (car key-entry))
-         (file (car (citar-file--files-for-entry
-                     key
-                     entry
-                     citar-library-paths
-                     '("pdf"))))
-         (nofile nil)
-         (title (citar-clean-string (citar-get-value 'title entry)))
-         (author (cond ((citar-has-a-value '(author) entry)
-                        (citar-get-value 'author entry))
-                        ((citar-has-a-value '(editor) entry)
-                         (concat (citar-get-value 'editor entry) " (ed.)")))))
-    (if (not file)
-        (print (format "I could not find an PDF file associated with \'%s\'" key))
+  (citar--check-configuration 'citar-library-paths)
+  (unless citar-library-paths
+    (user-error "Make sure `citar-library-paths' is non-nil"))
+  (let* ((files (gethash cite-key (citar-get-files cite-key))))
+    (unless files
+      (user-error (format "There are no PDF files associated with %s" citekey)))
+    (let ((file (or (unless (cdr files) (car files)) (completing-read "Please select a PDF file: " files)))
+          (title (citar-get-value 'title citekey))
+          (author (cond ((citar-get-value 'author citekey)
+                        (citar-get-value 'author citekey))
+                        ((citar-get-value 'editor citekey)
+                         (concat (citar-get-value 'editor citekey) " (ed.)")))))
       (progn
-        (copy-file file ex/citar-library-backup-path 1)
+        (copy-file file ex/bib-library-backup-path 1)
         (call-process-shell-command
          (concat "exiftool -overwrite_original_in_place -Title='" title "' -Author='" author "' " file))))))
 ```
