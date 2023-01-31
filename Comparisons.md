@@ -11,7 +11,7 @@ In comparison to those package, `citar`:
 - supports `CSL JSON` along with `bibtex` and `biblatex` bibliographic data
 - integrates with `Embark` to provide contextual actions in the minibuffer and buffer
 - an "adapter" system for different major modes, that integrates with the Embark support, provides consistent functionality (including `embark-act` at point) across those different modes
-- favors built-in functions and libraries like `seq`, `dolist` and `string` over separate packages like dash and s
+- favors built-in functions and libraries like `seq`, `dolist` and `string` over separate packages like `dash` and `s`
 - has seamless support for local and global bibliographic file caching
 
 In comparison to `org-ref`, `citar` is both more general, and more focused and modular:
