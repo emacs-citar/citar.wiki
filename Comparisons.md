@@ -7,7 +7,7 @@ Over time, the package has become increasingly decoupled from `bibtex-completion
 
 In comparison to those package, `citar`:
 
-- focuses on `org-cite` for org, and `pandoc` for markdown
+- focuses on `org-cite` for org, and `pandoc` for markdown (though can be user-configured for other citation syntaxes)
 - supports `CSL JSON` along with `bibtex` and `biblatex`
 - integrates with `Embark` to provide contextual actions in the minibuffer and buffer
 - an "adapter" system for different major modes, that integrates with the Embark support, provides consistent functionality (including `embark-act` at point) across those different modes
