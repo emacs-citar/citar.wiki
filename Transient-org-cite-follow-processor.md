@@ -52,7 +52,7 @@ If you would rather not use `embark-act` in the buffer, and prefer `hydra` or `t
     ("i" "Insert or edit" citar-insert-edit)
     ("d" "Delete key/citation" citar-org-delete-citation)]])
 
-;; Finally, create and register the org-cite processors.
+;; Finally, create and register the org-cite processor.
 
 (defun citar-menu-transient-follow (&optional datum _)
   "Follow function to use a transient menu for citar.
