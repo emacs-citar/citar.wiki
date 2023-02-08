@@ -16,24 +16,24 @@ If you would rather not use `embark-act` in the buffer, and prefer `hydra` or `t
 ;; A hydra would use the same functions.
 
 (defun citar-menu-open-entry ()
-  "A hydra interface to 'citar-open-entry'."
+  "An at-point interface to 'citar-open-entry'."
   (interactive)
   (citar--open-entry (citar-key-at-point)))
 
 (defun citar-menu-open-note ()
-    "A hydra interface to 'citar--open-note'."
+    "An at-point interface to 'citar-open-notes'."
   (interactive)
   (let ((key (citar-key-at-point)))
     (citar-open-notes (list key))))
 
-(defun citar-menu-open-library-file ()
-  "A hydra interface to 'citar--library-file-action'."
+(defun citar-menu-open-files ()
+  "An at-point interface to 'citar-open-files'."
   (interactive)
   (let ((key (citar-key-at-point)))
     (citar-open-files (list key))))
 
 (defun citar-menu-open ()
-    "A hydra interface to 'citar-open'."
+    "An at-point interface to 'citar-open'."
   (interactive)
   (let ((key (citar-key-at-point)))
     (citar-open (list key))))
@@ -43,9 +43,9 @@ If you would rather not use `embark-act` in the buffer, and prefer `hydra` or `t
 (transient-define-prefix citar-menu-transient ()
   ["Reference(s)\n"
    ["Open"
-    ("f" "library files" citar-menu-open-library-file)
+    ("f" "library files" citar-menu-open-files)
     ("e" "BibTeX entry" citar-menu-open-entry)
-    ("n" "notes" citar-menu-open-note)
+    ("n" "notes" citar-menu-open-notes)
     ("o" "files or links" citar-menu-open)]
 
    ["Edit"
@@ -53,14 +53,6 @@ If you would rather not use `embark-act` in the buffer, and prefer `hydra` or `t
     ("d" "Delete key/citation" citar-org-delete-citation)]])
 
 ;; Finally, create and register the org-cite processors.
-
-(defun citar-menu-follow (&optional datum _)
-  "Follow function to use a hydra for citar.
-DATUM is the org element."
-  (interactive)
-  (when (null datum) (setq datum (org-element-context)))
-  (if (eq 'citation-reference (org-element-type datum))
-      (citar-org-citation-reference/body)))
 
 (defun citar-menu-transient-follow (&optional datum _)
   "Follow function to use a transient menu for citar.
