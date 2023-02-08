@@ -20,7 +20,7 @@ If you would rather not use `embark-act` in the buffer, and prefer `hydra` or `t
   (interactive)
   (citar--open-entry (citar-key-at-point)))
 
-(defun citar-menu-open-note ()
+(defun citar-menu-open-notes ()
     "An at-point interface to 'citar-open-notes'."
   (interactive)
   (let ((key (citar-key-at-point)))
