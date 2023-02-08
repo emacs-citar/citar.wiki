@@ -4,7 +4,7 @@ If you would rather not use `embark-act` in the buffer, and prefer `hydra` or `t
 
 ```elisp
 
-;;; citar-menu.el --- Description -*- lexical-binding: t; -*-
+;;; citar-menu.el --- transient menu for citar -*- lexical-binding: t; -*-
 ;;
 ;;; Code:
 (require 'org-element)
