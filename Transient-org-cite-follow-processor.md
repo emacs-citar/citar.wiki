@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/1134/143768807-7ba4aced-a641-4577-af95-2f6bbb71ea23.png)
 
-If you would rather not use `embark-act` in the buffer, and prefer hydra or transient, here's how you can create such a processor; this example using transient (though the screenshot above is using `pretty-hydra`).
+If you would rather not use `embark-act` in the buffer, and prefer `hydra` or `transient`, here's how you can create such a processor; this example using transient (though the screenshot above is using `pretty-hydra`).
 
 ```elisp
 
