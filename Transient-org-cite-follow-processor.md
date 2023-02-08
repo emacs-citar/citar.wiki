@@ -64,9 +64,6 @@ DATUM is the org element."
 
 ;;;###autoload
 (org-cite-register-processor 'citar-transient
-  :follow #'citar-menu-follow)
-
-(org-cite-register-processor 'citar-transient
   :follow #'citar-menu-transient-follow)
 
 (provide 'citar-menu)
