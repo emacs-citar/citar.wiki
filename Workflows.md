@@ -3,3 +3,7 @@ Citar provides functions for accessing pre-existing bibliography database files,
 # Zotero
 
 https://kristofferbalintona.me/posts/202206141852/
+
+# Elfeed
+
+https://emacsconf.org/2021/talks/research/
