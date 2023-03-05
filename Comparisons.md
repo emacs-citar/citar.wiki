@@ -16,7 +16,7 @@ In comparison to those package, `citar`:
 
 In comparison to `org-ref`, `citar` is both more general, and more focused and modular:
 
-- per above, is not limited to org, and in org, only supports `org-cite`
+- per above, is not limited to org (also support LaTeX and markdown, and can be easily extended for other formats), and in org, only supports `org-cite`
 - [does not, and will not, support cross-references](https://github.com/bdarcus/citar/issues/427)
 - does not provide biblio etc lookup functionality (and likely won't; see [how to use embark-collect to do something similar](https://github.com/bdarcus/citar/wiki/Embark#embark-become))
 
