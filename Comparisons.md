@@ -16,7 +16,7 @@ In comparison to those package, `citar`:
 - favors built-in functions and libraries like `seq`, `dolist` and `string` over separate packages like `dash` and `s`
 - has seamless support for local and global bibliographic file caching
 
-## compare to `org-ref`
+## Compared to `org-ref`
 
 In comparison to `org-ref`, `citar` is both more general, and more focused and modular:
 
