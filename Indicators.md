@@ -2,6 +2,8 @@
 
 ### All-the-icons
 
+![image](https://user-images.githubusercontent.com/1134/226749363-b3747304-c74f-4a48-8c44-3c0811bf1ba0.png)
+
 Configure like so:
 
 ```elisp
