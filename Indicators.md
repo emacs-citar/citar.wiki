@@ -39,3 +39,7 @@ Configure like so:
    :function #'citar-has-notes
    :tag "has:notes"))
 ```
+
+### svg-lib
+
+TODO (please add if you figure out some nice examples)
