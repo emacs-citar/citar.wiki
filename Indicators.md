@@ -7,6 +7,8 @@
 Configure like so:
 
 ```elisp
+(setq citar-symbol-separator "  ") ; two spaces are needed with these
+
 (setq citar-indicators
   (list citar-indicator-files-icons
         citar-indicator-links-icons
