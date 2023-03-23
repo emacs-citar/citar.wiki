@@ -34,6 +34,8 @@ This command allows you to take the input you use for one command, but pipe it t
 
 That can be used to configure something similar to the "fallback" behavior you see in `helm-bibtex` and `ivy-bibtex`.
 
+![image](https://user-images.githubusercontent.com/1134/227363859-0fc16b01-d117-4db9-bd85-49882dda2cda.png)
+
 In order to configure that, you use a keymap, just as with `embark-act`.
 Here's an example for `biblio` lookup services, which in this case will be available if you are using `citar-open-library-files`:
 
