@@ -21,7 +21,7 @@ Configure like so:
             :face 'all-the-icons-green
             :v-adjust -0.1)
    :function #'citar-has-files
-   :padding "  "
+   :padding "  " ; need this because the default padding is too low for these icons
    :tag "has:files"))
 
 (defvar citar-indicator-links-icons
