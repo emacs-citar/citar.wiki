@@ -10,7 +10,8 @@ Configure like so:
 (setq citar-indicators
   (list citar-indicator-files-icons
         citar-indicator-links-icons
-        citar-indicator-notes-icons)) 
+        citar-indicator-notes-icons
+        citar-indicator-cited-icons)) 
 ```
 
 ```elisp
@@ -43,6 +44,15 @@ Configure like so:
    :function #'citar-has-notes
    :padding "  "
    :tag "has:notes"))
+
+(defvar citar-indicator-cited-icons
+  (citar-indicator-create
+   :symbol (all-the-icons-faicon
+            "circle-o"
+            :face 'all-the-icon-green)
+   :function #'citar-is-cited
+   :padding "  "
+   :tag "is:cited"))
 ```
 
 ### svg-lib
