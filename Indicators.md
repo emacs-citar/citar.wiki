@@ -2,7 +2,8 @@
 
 ### All-the-icons
 
-![image](https://user-images.githubusercontent.com/1134/226749363-b3747304-c74f-4a48-8c44-3c0811bf1ba0.png)
+![image](https://user-images.githubusercontent.com/1134/227638871-b506db69-5551-489c-8d80-23231d36c36b.png)
+
 
 Configure like so:
 
