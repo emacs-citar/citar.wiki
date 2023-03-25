@@ -1,4 +1,4 @@
-_Possible idea for enhancement that just occurred to me, that isn't possible with embark (IUC), but may be here: the menu should indicate whether a command will return results, much like the minibuffer indicators. I don't know how to implement that ATM, but feel free to add it if you do._
+_Possible idea for enhancement that just occurred to me, that isn't possible with embark (IUC), but may be here: the menu should indicate whether a command will return results, much like the minibuffer indicators. Basically, it would color-code the keys. I don't know how to implement that ATM, but feel free to add it if you do._
 
 ![image](https://user-images.githubusercontent.com/1134/143768807-7ba4aced-a641-4577-af95-2f6bbb71ea23.png)
 
