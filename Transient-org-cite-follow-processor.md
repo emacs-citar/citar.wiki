@@ -1,5 +1,7 @@
 _Possible idea for enhancement that just occurred to me, that isn't possible with embark (IUC), but may be here: the menu should indicate whether a command will return results, much like the minibuffer indicators. Basically, it would color-code the keys. I don't know how to implement that ATM, but please add it if you do._
 
+_Digging a bit more, not sure the above would work. But another idea: the transient could also enable setting the local citation style or command._
+
 ![image](https://user-images.githubusercontent.com/1134/143768807-7ba4aced-a641-4577-af95-2f6bbb71ea23.png)
 
 If you would rather not use `embark-act` in the buffer, and prefer `hydra` or `transient`, here's how you can create such a processor; this example using transient (though the screenshot above is using `pretty-hydra`).
