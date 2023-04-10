@@ -37,7 +37,7 @@ That can be used to configure something similar to the "fallback" behavior you s
 ![image](https://user-images.githubusercontent.com/1134/227363859-0fc16b01-d117-4db9-bd85-49882dda2cda.png)
 
 In order to configure that, you use a keymap, just as with `embark-act`.
-Here's an example for [`biblio`](https://github.com/cpitclaudel/biblio.el) lookup services, which in this case will be available if you are using `citar-open-library-files`:
+Here's an example for [`biblio`](https://github.com/cpitclaudel/biblio.el) lookup services, which in this case will be available if you are using `citar-open-files`:
 
 ```elisp
 ;; define the keymap
