@@ -35,21 +35,3 @@ That's it! Now simply call `embark-act` on a bibtex entry, and use the new keybi
 
 Update: since `embark-define-keymap` has been removed from the package, embark documentation recommends whatever method you normally use to define keymaps. Therefore one possibility is the builtin defvar-keymap. `embark-act` will now work again on a bibtex entry of your .bib file. 
 
-```emacs-lisp
-(defun bibtex-key-embark ()
-  (save-excursion
-    (bibtex-beginning-of-entry)
-    (when (looking-at bibtex-entry-maybe-empty-head)
-      (cons 'bibtex-key
-            (bibtex-key-in-head)))))
-
-(with-eval-after-load "citar-embark"
-  (defvar-keymap bibtex-key-embark-map
-    :doc "Embark keymap"
-    :parent citar-embark-bibtex-map
-    "f" #'citar-open
-    "n" #'citar-open-notes)
-  (add-to-list 'embark-keymap-alist '(bibtex-key . bibtex-key-embark-map)))
-```
-
-
