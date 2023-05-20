@@ -43,10 +43,6 @@ Update: since `embark-define-keymap` has been removed from the package, embark d
       (cons 'bibtex-key
             (bibtex-key-in-head)))))
 
-(with-eval-after-load "embark"
-  (add-to-list 'embark-target-finders 'bibtex-key-embark))
-
-
 (with-eval-after-load "citar-embark"
   (defvar-keymap bibtex-key-embark-map
     :doc "Embark keymap"
