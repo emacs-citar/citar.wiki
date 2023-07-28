@@ -45,7 +45,7 @@ have similar usage."
 Now for the icons:
 
 ```elisp
-;; I want icons for files, links, notes and then my maps.
+;; I want icons for files, links, org notes and then my maps.
 (setq citar-indicators
   (list citar-indicator-files-icons
 	citar-indicator-links-icons
