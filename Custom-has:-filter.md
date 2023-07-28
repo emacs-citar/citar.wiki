@@ -1,4 +1,6 @@
-As well as Org mode notes, I keep paper notes of texts I read (well, I draw maps of them), but I lose track track of where they all are after a decade of making them. So as well as helping me cite things in texts, I would like Citar to help me use my biblatex as a database for my maps. Specifically, I want to be able to list all items with a map, using has:maps, and to display their physical location. I thought I would share in case anyone else out there might be wanting something similar.
+As well as Org mode notes, I keep paper notes of texts I read (well, I draw maps of them), but I lose track track of where they all are after a decade of making them. So as well as helping me cite things in texts, I would like Citar to help me use my biblatex as a database for my maps. Specifically, I want to be able to list all items with a map, using has:maps, and to display their physical location. 
+
+This turned out to be very easy. I thought I would share in case anyone else out there might be wanting something similar.
 
 ![image](https://github.com/emacs-citar/citar/assets/8701448/dc0852dd-0f57-4a74-9b11-0147dc73bfeb)
 
