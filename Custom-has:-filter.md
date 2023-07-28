@@ -13,7 +13,7 @@ In my BiBLaTeX file I've added my own field `notelocation` where I store the loc
   notelocation = {map:germany/book2017}, % I prefix with `map:` so I can easily cycle through my locations via hippie-expand
   location     = {Victoria \& Toronto}}
 ``` 
-Now I need to process this into citar. The work for this has already been done by Embark's developers. I just need to copy and customize two symbols related to importing links in citar.el.
+Now I need to process this into citar. The work for this has already been done by Citar's developers. I just need to copy and customize two symbols related to importing links in citar.el.
 
 ``` elisp
 ;; Storing notelocation in a list is overkill as I will only use one field name (notelocation),
