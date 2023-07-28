@@ -4,7 +4,7 @@ As well as Org mode notes, I keep paper notes of texts I read (well, I draw maps
 
 This turned out to be very easy. I thought I would share what I did in case anyone else out there might be wanting something similar.
 
-In my BiBLaTeX file I've added my own field `notelocation` where I store the location of the map. For example
+In my BiBLaTeX file I've added my own field `notelocation` where I store the location of maps. For example
 
 ``` bib
 @Book{innis-1986-empir-civil,
