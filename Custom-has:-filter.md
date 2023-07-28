@@ -71,7 +71,7 @@ Now for the icons:
    :padding " "
    :tag "has:maps"))
 
-;;; And here are how I've defined my other icon indicators, sticking to Font Awesome icons for consistency.
+;;; And here are how I've defined my other icon indicators, sticking to Font Awesome icons (`all-the-icons-faicon`) for consistency.
 
 ;; PDF/general file icon
 (defvar citar-indicator-files-icons
