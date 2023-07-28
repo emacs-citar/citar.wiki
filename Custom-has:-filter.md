@@ -112,7 +112,7 @@ Now for the icons:
 
 And finally, just add the `notelocation` field to my `citar-tempaltes` 
 ```elisp
-;; Aside from notelocation, I also add a field for the original date of publication, `origdate`.
+;; Aside from `notelocation`, I also add a field for the original date of publication, `origdate`.
 (setq citar-templates
   '((main . "${author editor:30%sn} ${origdate:4} ${date year issued:4} ${title:48} ${subtitle:48} ${notelocation:22}")
     (suffix . " ${=key= id:15}  ${=type=:8}  ${tags keywords:10}")
