@@ -1,4 +1,4 @@
-As well as Org mode notes, I keep paper notes of texts I read (well, I draw maps of them), so I wanted citar to be able to show only items with an associated map (ie, be able to use has:maps), as well as to display their physical location. Thought I would share in case anyone else out there might be wanting something similar.
+As well as Org mode notes, I keep paper notes of texts I read (well, I draw maps of them), but I lose track track of where they all are after a decade of making them. I would like Citar to help me use my biblatex as a database for them, as well as helping me cite things in texts. Specifically, I want to be able to list all the items with a map, using has:maps, and to display their physical location. I thought I would share in case anyone else out there might be wanting something similar.
 
 ![image](https://github.com/emacs-citar/citar/assets/8701448/dc0852dd-0f57-4a74-9b11-0147dc73bfeb)
 
@@ -110,7 +110,7 @@ Now for the icons:
    :tag "has:notes"))
 ```
 
-And finally, just add the `notelocation` field to my `citar-tempaltes` 
+And finally, just add the `notelocation` field to my `citar-templates` 
 ```elisp
 ;; Aside from `notelocation`, I also add a field for the original date of publication, `origdate`.
 (setq citar-templates
