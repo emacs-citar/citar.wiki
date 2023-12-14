@@ -5,6 +5,9 @@
 Note: Doom, and its biblio module, now uses `nerd-icons`. 
 So this is now default there when using the `+icons` flag.
 
+![image](https://github.com/emacs-citar/citar/assets/1134/279f6896-8510-48b8-87f3-7a758ed1ff4e)
+
+
 ```elisp
     (defvar citar-indicator-files-icons
       (citar-indicator-create
