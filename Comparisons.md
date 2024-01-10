@@ -30,7 +30,7 @@ More generally, the creator and maintainer here works at the border of the socia
 
 ## Frontends
 
-* `citar` (frontend, latex/markdown/org, uses org-cite for org, based on parsebib)
+* `citar` (frontend, latex/markdown/org, uses org-cite for org, based on parsebib and an internal cache)
 * `ivy-bibtex`, `helm-bibtex`, `consult-bibtex` (frontends to `bibtex-completion`, latex/markdown/org and more, does not currently provide org-cite processors)
 * `bibtex-completion` (middleware, based on `parsebib` and `biblio`)
 * `org-ref` (frontend, only org, does not use org-cite, based on `bibtex-completion`/`parsebib`/`citeproc`)
