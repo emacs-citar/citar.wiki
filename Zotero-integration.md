@@ -22,7 +22,7 @@ It is possible to configure `citar-open-entry-function` so that it uses `citar-o
 
 If you want to be able to access both options, you can add an action to the `citar-embark-map`: `(define-key citar-embark-map (kbd "z") #'citar-open-entry-in-zotero)` for example in the `citar-embark` `use-package`form:
 
-```
+```elisp
 (use-package citar-embark
   :after citar embark
   :ensure t
@@ -32,4 +32,4 @@ If you want to be able to access both options, you can add an action to the `cit
   (define-key citar-embark-map (kbd "z") #'citar-open-entry-in-zotero)
   )
 ```
-Now `e` will open the entry in the bib file and `z` in Zotero.
+Now, `e` will open the entry in the bib file (the default) and `z` in Zotero.
