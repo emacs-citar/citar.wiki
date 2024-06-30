@@ -6,5 +6,5 @@ For example, if you don't want links to be shown, add the following to your conf
 
 
 ```elisp
-(setq citar-open-resources (:files :notes :create-notes))
+(setq citar-open-resources '(:files :notes :create-notes))
 ```
