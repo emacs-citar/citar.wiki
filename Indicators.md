@@ -40,7 +40,7 @@ So this is now default there when using the `+icons` flag.
       (citar-indicator-create
        :symbol (nerd-icons-faicon
                 "nf-fa-circle_o"
-                :face 'nerd-icon-green)
+                :face 'nerd-icons-green)
        :function #'citar-is-cited
        :padding "  "
        :tag "is:cited"))
@@ -96,7 +96,7 @@ Configure like so:
   (citar-indicator-create
    :symbol (all-the-icons-faicon
             "circle-o"
-            :face 'all-the-icon-green)
+            :face 'all-the-icons-green)
    :function #'citar-is-cited
    :padding "  "
    :tag "is:cited"))
