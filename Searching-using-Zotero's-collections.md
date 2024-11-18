@@ -1,4 +1,4 @@
-When using [https://github.com/retorquere/zotero-better-bibtex](https://github.com/retorquere/zotero-better-bibtex) Zotero's collection are exported as "groups" in the bib file. As explained in https://github.com/emacs-citar/citar/issues/769#issuecomment-2483019322 and https://github.com/emacs-citar/citar/issues/741, " the groups fields are parsed, and so stored in the cache". 
+When using [https://github.com/retorquere/zotero-better-bibtex](https://github.com/retorquere/zotero-better-bibtex), Zotero's collection are exported as "groups" in the bib file. As explained in https://github.com/emacs-citar/citar/issues/769#issuecomment-2483019322 and https://github.com/emacs-citar/citar/issues/741, " the groups fields are parsed, and so stored in the cache". 
 
 To use them in searches (and/or to narrow searches) all you need to do is add "groups" to the `citar-templates`.  This is a simple example
 
