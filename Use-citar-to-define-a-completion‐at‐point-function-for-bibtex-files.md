@@ -1,4 +1,4 @@
-If you manage your `.bib` files using Emacs, it can be convenient to have a completion-at-point function when writing the values for certain fields. Here's a small library that defined such a function. It can optionally make use of the `citar` hash table, thus avoiding having to parse each file in your `bibtex-files`. 
+If you manage your `.bib` files using Emacs, it can be convenient to have a completion-at-point function when writing the values for certain fields. Here's a small library that defined such a function. It can optionally make use of the `citar` hash table, thus avoiding having to parse each file in your `bibtex-files`. (This is also available [here](https://github.com/apc/bib-capf), warts and all.)
 
 
 ``` emacs lisp
